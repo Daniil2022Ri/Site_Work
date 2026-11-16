@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Даниил Рыбьяков — создание сайтов, лендингов и интернет-магазинов под ключ</title>
+  <meta name="description" content="Разработка лендингов, корпоративных сайтов и интернет-магазинов под ключ: прототип, дизайн, верстка, WordPress/WooCommerce и fullstack-разработка. От MVP до полноценного продукта.">
+  <meta name="author" content="Daniil Rybiakov">
+  <meta name="theme-color" content="#07080b">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- TODO: замените https://daniil-rybiakov.ru/ на свой домен после публикации -->
+  <link rel="canonical" href="https://daniil-rybiakov.ru/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Даниил Рыбьяков — разработка сайтов">
+  <meta property="og:title" content="Сайты, которые приводят клиентов — Даниил Рыбьяков">
+  <meta property="og:description" content="Лендинги, корпоративные сайты и интернет-магазины под ключ. Один исполнитель: дизайн, верстка, WordPress/WooCommerce, fullstack.">
+  <meta property="og:url" content="https://daniil-rybiakov.ru/">
+  <meta property="og:image" content="https://daniil-rybiakov.ru/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307080b'/%3E%3Crect x='1.5' y='1.5' width='61' height='61' rx='12.5' fill='none' stroke='%23ff9d00' stroke-width='2'/%3E%3Ctext x='32' y='43' font-family='Segoe UI,Arial,sans-serif' font-size='25' font-weight='700' fill='%23ff9d00' text-anchor='middle'%3EDR%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <!-- Иконки -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 3 2 10.5l6 2.5 2 6 3.5-4 5 3.5L22 3Z"/><path d="m8.5 13 9-7"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.4-3.88-1.4-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.78 2.7 1.26 3.36.97.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a10.9 10.9 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5.5A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9.5" cy="20" r="1.4"/><circle cx="17.5" cy="20" r="1.4"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V6a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v15"/><path d="M15 10h3a2 2 0 0 1 2 2v9M2 21h20"/><path d="M8 8h3M8 12h3M8 16h3"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 3.5a5.5 5.5 0 0 0-7 7L3 16v4h4l5.5-5.5a5.5 5.5 0 0 0 7-7l-3 3-3-3 3-3Z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.8 2.8M15.2 15.2 18 18M18 6l-2.8 2.8M8.8 15.2 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  </svg>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Даниил Рыбьяков — на главную">
+        <span class="brand__mark" aria-hidden="true">DR</span>
+        <span class="brand__text">
+          <strong>Даниил Рыбьяков</strong>
+          <span>разработка сайтов</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#work">Работы</a>
+        <a href="#process">Процесс</a>
+        <a href="#pricing">Пакеты</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm header__cta" href="#contact">
+          Обсудить проект
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+        </a>
+        <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню">
+          <svg class="icon burger__open" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon burger__close" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <nav aria-label="Мобильная навигация">
+      <a href="#services"><span>01</span>Услуги</a>
+      <a href="#work"><span>02</span>Работы</a>
+      <a href="#process"><span>03</span>Процесс</a>
+      <a href="#pricing"><span>04</span>Пакеты</a>
+      <a href="#about"><span>05</span>Обо мне</a>
+      <a href="#faq"><span>06</span>FAQ</a>
+      <a href="#contact"><span>07</span>Контакты</a>
+    </nav>
+    <div class="mobile-menu__footer">
+      <a class="btn btn--primary" href="#contact">Обсудить проект</a>
+      <div class="mobile-menu__links">
+        <a href="https://t.me/danilRyDeveloperFullStack" target="_blank" rel="noopener">Telegram</a>
+        <a href="mailto:hhffcgubv@gmail.com">Почта</a>
+        <a href="https://github.com/Daniil2022Ri" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+      <div class="hero__glow" id="heroGlow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="status-pill">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            Беру новые проекты — декабрь 2026
+          </p>
+
+          <h1 class="hero__title">
+            Сайты, которые<br>
+            <span class="grad">приводят клиентов</span>
+          </h1>
+
+          <p class="hero__lead">
+            Лендинги, корпоративные сайты и интернет-магазины под ключ.
+            Проектирую, рисую, верстаю и программирую сам — от MVP
+            до полноценного продукта с оплатой, админкой и аналитикой.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#contact">
+              Обсудить проект
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#work">
+              Смотреть работы
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+
+          <dl class="hero__stats">
+            <div>
+              <dt>Проектов в портфолио</dt>
+              <dd><span class="count" data-count="50" data-suffix="+">50+</span></dd>
+            </div>
+            <div>
+              <dt>Направление</dt>
+              <dd>Fullstack</dd>
+            </div>
+            <div>
+              <dt>MVP-лендинг</dt>
+              <dd>от 3 дней</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__visual">
+          <div class="mock">
+            <div class="mock__bar">
+              <span class="mock__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="mock__url">wanderlust — лендинг турагентства</span>
+            </div>
+            <img src="assets/img/cases/wanderlust.webp" width="1200" height="750" alt="Лендинг турагентства Wanderlust: тёмный герой-блок с направлениями и ценами" fetchpriority="high">
+            <div class="mock__shine" aria-hidden="true"></div>
+          </div>
+
+          <div class="float-card float-card--mini" aria-hidden="true">
+            <img src="assets/img/cases/kickstore.webp" width="1200" height="750" alt="" loading="lazy">
+            <span class="float-card__label">Магазин кроссовок · React</span>
+          </div>
+
+          <ul class="hero__chips" aria-label="Что входит в работу">
+            <li>Адаптив 320–1920</li>
+            <li>SEO-база</li>
+            <li>Анимации</li>
+            <li>WordPress / WooCommerce</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= УСЛУГИ ================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__label"><span>01</span> Услуги</p>
+          <h2 class="section__title">Сайт под задачу,<br>а не шаблон из коробки</h2>
+          <p class="section__lead">
+            Сначала разбираемся, что должен делать сайт — продавать, собирать заявки,
+            презентовать компанию или закрывать внутренние процессы. Потом выбираем
+            технологию: WordPress для скорости или кастом для нестандартной логики.
+          </p>
+        </header>
+
+        <div class="services">
+          <article class="service reveal">
+            <span class="service__num" aria-hidden="true">01</span>
+            <span class="service__icon" aria-hidden="true"><svg class="icon"><use href="#i-layout"/></svg></span>
+            <h3>Лендинги</h3>
+            <p>Одностраничник с продающей структурой: оффер, доказательства, заявка. От брифа до публикации.</p>
+            <ul>
+              <li>Прототип и структура блоков</li>
+              <li>Пиксель-в-пиксель верстка</li>
+              <li>Формы + Telegram или CRM</li>
+              <li>Метрика и цели</li>
+            </ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__num" aria-hidden="true">02</span>
+            <span class="service__icon" aria-hidden="true"><svg class="icon"><use href="#i-cart"/></svg></span>
+            <h3>Интернет-магазины</h3>
+            <p>WooCommerce на WordPress или кастомный магазин, когда нужна своя логика и интеграции.</p>
+            <ul>
+              <li>Каталог, фильтры, поиск</li>
+              <li>Корзина и оформление</li>
+              <li>Оплата и доставка</li>
+              <li>Обучение админке</li>
+            </ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__num" aria-hidden="true">03</span>
+            <span class="service__icon" aria-hidden="true"><svg class="icon"><use href="#i-building"/></svg></span>
+            <h3>Сайт-визитка и корпоративный сайт</h3>
+            <p>Многостраничник для компании: услуги, кейсы, команда, контакты. С удобной админкой.</p>
+            <ul>
+              <li>Структура и навигация</li>
+              <li>CMS: WordPress</li>
+              <li>Блог и новости</li>
+              <li>Формы и карты</li>
+            </ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__num" aria-hidden="true">04</span>
+            <span class="service__icon" aria-hidden="true"><svg class="icon"><use href="#i-code"/></svg></span>
+            <h3>Верстка по макету</h3>
+            <p>Готовый дизайн в Figma или PSD превращаю в семантичный адаптивный код без конструкторов.</p>
+            <ul>
+              <li>Точность до пикселя</li>
+              <li>Семантика и БЭМ</li>
+              <li>Анимации и интерактив</li>
+              <li>Кроссбраузерность</li>
+            </ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__num" aria-hidden="true">05</span>
+            <span class="service__icon" aria-hidden="true"><svg class="icon"><use href="#i-layers"/></svg></span>
+            <h3>Fullstack-разработка</h3>
+            <p>Веб-приложение целиком: API, база данных и интерфейс. Когда лендинга уже недостаточно.</p>
+            <ul>
+              <li>Java / Spring Boot API</li>
+              <li>React или Vue</li>
+              <li>PostgreSQL, Redis</li>
+              <li>Авторизация и роли</li>
+            </ul>
+          </article>
+
+          <article class="service reveal">
+            <span class="service__num" aria-hidden="true">06</span>
+            <span class="service__icon" aria-hidden="true"><svg class="icon"><use href="#i-wrench"/></svg></span>
+            <h3>Доработка и ускорение</h3>
+            <p>Сайт уже есть, но медленный, сломанный или «страшный на телефоне»? Разберусь и починю.</p>
+            <ul>
+              <li>Короткий аудит кода</li>
+              <li>Оптимизация скорости</li>
+              <li>Новые блоки и страницы</li>
+              <li>Перенос на хостинг</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= РАБОТЫ ================= -->
+    <section class="section section--alt" id="work">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__label"><span>02</span> Работы</p>
+          <h2 class="section__title">Живые проекты,<br>а не картинки в портфолио</h2>
+          <p class="section__lead">
+            Каждый кейс можно открыть и потрогать: каталог, корзина, фильтры, работа с API.
+            Все проекты написаны с нуля — без готовых тем и конструкторов.
+          </p>
+        </header>
+
+        <div class="filters reveal" aria-label="Фильтр проектов">
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Все <span>5</span></button>
+          <button class="filter" type="button" data-filter="shop" aria-pressed="false">Магазины <span>2</span></button>
+          <button class="filter" type="button" data-filter="landing" aria-pressed="false">Лендинги <span>1</span></button>
+          <button class="filter" type="button" data-filter="web" aria-pressed="false">Веб-сервисы <span>2</span></button>
+        </div>
+
+        <div class="cases" id="cases">
+          <article class="case reveal" data-cat="shop">
+            <a class="case__media" href="https://daniil2022ri.github.io/Portfolio_Backend/Normal_verstka_Web/Site_Gadjet_Store/" target="_blank" rel="noopener" aria-label="Открыть живое демо TechStore">
+              <img src="assets/img/cases/techstore.webp" width="1200" height="750" alt="TechStore — интернет-магазин гаджетов: тёмный герой-блок с карточками товаров" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Магазин</span>
+                <span class="tag tag--ghost">Vue 3</span>
+              </div>
+              <h3>TechStore — магазин гаджетов</h3>
+              <p>Каталог с фильтрами, корзина с пересчётом, оформление заказа. Реактивность без сборки и зависимостей.</p>
+              <div class="case__foot">
+                <a class="link" href="https://daniil2022ri.github.io/Portfolio_Backend/Normal_verstka_Web/Site_Gadjet_Store/" target="_blank" rel="noopener">Живое демо <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="link link--muted" href="https://github.com/Daniil2022Ri/Portfolio_Backend/tree/main/Normal_verstka_Web/Site_Gadjet_Store" target="_blank" rel="noopener">Код <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="case reveal" data-cat="shop">
+            <a class="case__media" href="https://daniil2022ri.github.io/Portfolio_Backend/Normal_verstka_Web/Site_shooth_Store/" target="_blank" rel="noopener" aria-label="Открыть живое демо KickStore">
+              <img src="assets/img/cases/kickstore.webp" width="1200" height="750" alt="KickStore — магазин кроссовок: карточки брендов и акцентный градиент" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Магазин</span>
+                <span class="tag tag--ghost">React 18</span>
+              </div>
+              <h3>KickStore — магазин кроссовок</h3>
+              <p>Наклонные карточки брендов в hero, каталог, быстрый заказ и корзина. Акцент на коллекцию и доверие.</p>
+              <div class="case__foot">
+                <a class="link" href="https://daniil2022ri.github.io/Portfolio_Backend/Normal_verstka_Web/Site_shooth_Store/" target="_blank" rel="noopener">Живое демо <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="link link--muted" href="https://github.com/Daniil2022Ri/Portfolio_Backend/tree/main/Normal_verstka_Web/Site_shooth_Store" target="_blank" rel="noopener">Код <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="case reveal" data-cat="landing">
+            <a class="case__media" href="https://daniil2022ri.github.io/Portfolio_Backend/Normal_verstka_Web/Site_Travel_Store/" target="_blank" rel="noopener" aria-label="Открыть живое демо Wanderlust">
+              <img src="assets/img/cases/wanderlust.webp" width="1200" height="750" alt="Wanderlust — лендинг турагентства с направлениями и ценами туров" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Лендинг</span>
+                <span class="tag tag--ghost">React</span>
+              </div>
+              <h3>Wanderlust — турагентство</h3>
+              <p>Продающая структура: направления с ценами, преимущества, отзывы, форма бронирования. Плавные анимации.</p>
+              <div class="case__foot">
+                <a class="link" href="https://daniil2022ri.github.io/Portfolio_Backend/Normal_verstka_Web/Site_Travel_Store/" target="_blank" rel="noopener">Живое демо <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="link link--muted" href="https://github.com/Daniil2022Ri/Portfolio_Backend/tree/main/Normal_verstka_Web/Site_Travel_Store" target="_blank" rel="noopener">Код <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="case reveal" data-cat="web">
+            <a class="case__media" href="https://daniil2022ri.github.io/Portfolio_Backend/Web_API_sites/CurrencyHub/" target="_blank" rel="noopener" aria-label="Открыть живое демо CurrencyHub">
+              <img src="assets/img/cases/currencyhub.webp" width="1200" height="750" alt="CurrencyHub — конвертер валют с живыми курсами и графиками" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Веб-сервис</span>
+                <span class="tag tag--ghost">REST API</span>
+              </div>
+              <h3>CurrencyHub — курсы валют</h3>
+              <p>Конвертер и таблица курсов с реальными данными из API: кэширование, обработка ошибок, графики динамики.</p>
+              <div class="case__foot">
+                <a class="link" href="https://daniil2022ri.github.io/Portfolio_Backend/Web_API_sites/CurrencyHub/" target="_blank" rel="noopener">Живое демо <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="link link--muted" href="https://github.com/Daniil2022Ri/Portfolio_Backend/tree/main/Web_API_sites/CurrencyHub" target="_blank" rel="noopener">Код <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="case case--wide reveal" data-cat="web">
+            <a class="case__media" href="https://daniil2022ri.github.io/Portfolio_Backend/Web_API_sites/Weather_monitoring_site/" target="_blank" rel="noopener" aria-label="Открыть живое демо WeatherApp">
+              <img src="assets/img/cases/weather.webp" width="1200" height="750" alt="WeatherApp — сервис погоды с почасовым прогнозом" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Веб-сервис</span>
+                <span class="tag tag--ghost">JS + API</span>
+              </div>
+              <h3>WeatherApp — мониторинг погоды</h3>
+              <p>Поиск города, текущая погода, почасовой и недельный прогноз. Работа с внешним API и состояниями загрузки.</p>
+              <div class="case__foot">
+                <a class="link" href="https://daniil2022ri.github.io/Portfolio_Backend/Web_API_sites/Weather_monitoring_site/" target="_blank" rel="noopener">Живое демо <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="link link--muted" href="https://github.com/Daniil2022Ri/Portfolio_Backend/tree/main/Web_API_sites/Weather_monitoring_site" target="_blank" rel="noopener">Код <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="more-work reveal">
+          <h3 class="more-work__title">Ещё проекты — код и разборы</h3>
+          <ul class="more-work__list">
+            <li>
+              <a href="https://github.com/Daniil2022Ri/nebula-store" target="_blank" rel="noopener">
+                <span class="more-work__name">Nebula Store</span>
+                <span class="more-work__desc">Витрина магазина + REST API на Java 21 и Spring Boot</span>
+                <span class="more-work__stack">Java · Spring Boot · JS</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Daniil2022Ri/FullStack_Project_SyncBoard" target="_blank" rel="noopener">
+                <span class="more-work__name">SyncBoard</span>
+                <span class="more-work__desc">Fullstack-таскборд: задачи, статусы, роли пользователей</span>
+                <span class="more-work__stack">Java · Spring · REST</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Daniil2022Ri/BookShop" target="_blank" rel="noopener">
+                <span class="more-work__name">BookShop</span>
+                <span class="more-work__desc">Книжный магазин: каталог, карточки товаров, оформление</span>
+                <span class="more-work__stack">Java · Web</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Daniil2022Ri/LendingVideoPlatform" target="_blank" rel="noopener">
+                <span class="more-work__name">Video Platform</span>
+                <span class="more-work__desc">Лендинг видеоплатформы: адаптив, анимации, секции</span>
+                <span class="more-work__stack">HTML · CSS · JS</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Daniil2022Ri/AIAssistantBackend" target="_blank" rel="noopener">
+                <span class="more-work__name">AI Assistant Backend</span>
+                <span class="more-work__desc">Реактивный бэкенд с SSE-стримингом, Redis и PostgreSQL</span>
+                <span class="more-work__stack">Java · WebFlux · Redis</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Daniil2022Ri/Bank-DDD" target="_blank" rel="noopener">
+                <span class="more-work__name">Bank-DDD</span>
+                <span class="more-work__desc">7 микросервисов, DDD, JWT и 207 тестов — про надёжность</span>
+                <span class="more-work__stack">Java · DDD · Microservices</span>
+              </a>
+            </li>
+          </ul>
+          <div class="more-work__links">
+            <a class="link" href="https://github.com/Daniil2022Ri?tab=repositories" target="_blank" rel="noopener">Все репозитории на GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            <a class="link link--muted" href="https://daniil2022ri.github.io/Portfolio_Backend/" target="_blank" rel="noopener">Техническое портфолио (backend) <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ПРОЦЕСС ================= -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="split">
+          <header class="section__head section__head--sticky reveal">
+            <p class="section__label"><span>03</span> Процесс</p>
+            <h2 class="section__title">Понятные этапы<br>и фиксированные сроки</h2>
+            <p class="section__lead">
+              Вы всегда знаете, на каком этапе проект, что происходит сейчас
+              и что нужно от вас. Без «мы ещё думаем» и пропаданий на неделю.
+            </p>
+            <a class="btn btn--ghost btn--sm" href="#contact">Начать с брифа <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </header>
+
+          <ol class="timeline">
+            <li class="timeline__item reveal">
+              <span class="timeline__num" aria-hidden="true">01</span>
+              <div class="timeline__body">
+                <div class="timeline__head">
+                  <h3>Бриф и цели</h3>
+                  <span class="timeline__time">30–60 минут</span>
+                </div>
+                <p>Обсуждаем задачу: кто клиент, что считаем заявкой, какие сайты нравятся и чем не устраивает текущий. Фиксируем объём и бюджет.</p>
+                <p class="timeline__out"><b>Результат:</b> понятное ТЗ и смета</p>
+              </div>
+            </li>
+            <li class="timeline__item reveal">
+              <span class="timeline__num" aria-hidden="true">02</span>
+              <div class="timeline__body">
+                <div class="timeline__head">
+                  <h3>Структура и прототип</h3>
+                  <span class="timeline__time">1–2 дня</span>
+                </div>
+                <p>Собираю логику страницы: какие блоки нужны, в каком порядке, какие аргументы работают на вашу аудиторию. Согласуем до дизайна.</p>
+                <p class="timeline__out"><b>Результат:</b> wireframe и каркас текстов</p>
+              </div>
+            </li>
+            <li class="timeline__item reveal">
+              <span class="timeline__num" aria-hidden="true">03</span>
+              <div class="timeline__body">
+                <div class="timeline__head">
+                  <h3>Дизайн</h3>
+                  <span class="timeline__time">2–4 дня</span>
+                </div>
+                <p>Визуальный стиль, сетка, типографика, состояния кнопок и форм, мобильная версия. Все макеты — в Figma, правки по ходу этапа.</p>
+                <p class="timeline__out"><b>Результат:</b> макет в Figma со всеми экранами</p>
+              </div>
+            </li>
+            <li class="timeline__item reveal">
+              <span class="timeline__num" aria-hidden="true">04</span>
+              <div class="timeline__body">
+                <div class="timeline__head">
+                  <h3>Верстка и разработка</h3>
+                  <span class="timeline__time">3–14 дней</span>
+                </div>
+                <p>Семантичная адаптивная верстка, анимации, формы, интеграции. WordPress, WooCommerce или кастомный бэкенд — по задаче. Показываю прогресс на тестовом домене.</p>
+                <p class="timeline__out"><b>Результат:</b> работающий сайт на тестовом адресе</p>
+              </div>
+            </li>
+            <li class="timeline__item reveal">
+              <span class="timeline__num" aria-hidden="true">05</span>
+              <div class="timeline__body">
+                <div class="timeline__head">
+                  <h3>Запуск и поддержка</h3>
+                  <span class="timeline__time">1 день + сопровождение</span>
+                </div>
+                <p>Домен, хостинг, SSL, почта, аналитика и цели. Передаю доступы и код, показываю, как управлять сайтом. 14 дней правок — бесплатно.</p>
+                <p class="timeline__out"><b>Результат:</b> сайт в продакшене и понятная инструкция</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ПАКЕТЫ ================= -->
+    <section class="section section--alt" id="pricing">
+      <div class="container">
+        <header class="section__head section__head--center reveal">
+          <p class="section__label"><span>04</span> Пакеты</p>
+          <h2 class="section__title">Сколько стоит сайт</h2>
+          <p class="section__lead">
+            Ниже — стартовые цены, чтобы вы могли прикинуть бюджет. Итоговая
+            смета фиксируется после брифа и не меняется по ходу работы.
+          </p>
+        </header>
+
+        <div class="plans">
+          <article class="plan reveal">
+            <div class="plan__top">
+              <h3>MVP-лендинг</h3>
+              <p>Быстро проверить идею и начать собирать заявки.</p>
+            </div>
+            <p class="plan__price"><span>от</span> 25 000 <span>₽</span></p>
+            <p class="plan__time">3–5 дней</p>
+            <ul class="plan__list">
+              <li>Одна страница, до 6 блоков</li>
+              <li>Адаптив под телефон и планшет</li>
+              <li>Форма заявки в Telegram или на почту</li>
+              <li>Базовая SEO-разметка и favicon</li>
+              <li>Подключение Яндекс.Метрики</li>
+            </ul>
+            <button class="btn btn--ghost plan__btn" type="button" data-package="Лендинг (MVP)">Выбрать пакет</button>
+          </article>
+
+          <article class="plan plan--featured reveal">
+            <span class="plan__badge">Чаще всего выбирают</span>
+            <div class="plan__top">
+              <h3>Продающий лендинг</h3>
+              <p>Полноценная посадочная страница под рекламу и запуск.</p>
+            </div>
+            <p class="plan__price"><span>от</span> 45 000 <span>₽</span></p>
+            <p class="plan__time">7–10 дней</p>
+            <ul class="plan__list">
+              <li>До 10 блоков + прототип</li>
+              <li>Каркас текстов и офферов</li>
+              <li>Индивидуальный дизайн в Figma</li>
+              <li>Анимации и микровзаимодействия</li>
+              <li>Интеграция с CRM или Telegram-ботом</li>
+              <li>Проверка Lighthouse и скорости</li>
+            </ul>
+            <button class="btn btn--primary plan__btn" type="button" data-package="Продающий лендинг">Выбрать пакет</button>
+          </article>
+
+          <article class="plan reveal">
+            <div class="plan__top">
+              <h3>Интернет-магазин</h3>
+              <p>WooCommerce или кастом — магазин, который удобно вести.</p>
+            </div>
+            <p class="plan__price"><span>от</span> 90 000 <span>₽</span></p>
+            <p class="plan__time">от 2 недель</p>
+            <ul class="plan__list">
+              <li>Каталог, категории, фильтры</li>
+              <li>Корзина и оформление заказа</li>
+              <li>Оплата и варианты доставки</li>
+              <li>Личный кабинет покупателя</li>
+              <li>SEO-структура карточек</li>
+              <li>Обучение работе с админкой</li>
+            </ul>
+            <button class="btn btn--ghost plan__btn" type="button" data-package="Интернет-магазин">Выбрать пакет</button>
+          </article>
+        </div>
+
+        <div class="pricing-note reveal">
+          <div>
+            <h3>Нестандартная задача?</h3>
+            <p>Веб-приложение, интеграция с 1С, партнёрский кабинет, автоматизация — считаю по объёму работ после брифа.</p>
+          </div>
+          <a class="btn btn--primary btn--sm" href="#contact">Обсудить задачу <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <p class="pricing-fine reveal">
+          Работаю по договору. Оплата: 50% предоплата, 50% после сдачи. Домен, хостинг
+          и платные сервисы оплачиваются отдельно по фактической стоимости.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= СТЕК ================= -->
+    <section class="stack" aria-label="Технологии">
+      <p class="sr-only">Технологии: HTML5, CSS3, JavaScript, React, Vue 3, адаптивная верстка, WordPress, WooCommerce, Elementor, Figma, Java, Spring Boot, REST API, PostgreSQL, Redis, Docker, Git, Nginx, Unity и C#.</p>
+      <div class="stack__row" data-direction="left" aria-hidden="true">
+        <div class="stack__track">
+          <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">React</span><span class="chip">Vue 3</span><span class="chip">Адаптивная верстка</span><span class="chip">WordPress</span><span class="chip">WooCommerce</span><span class="chip">Elementor</span><span class="chip">Figma</span><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">REST API</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Docker</span><span class="chip">Git</span><span class="chip">Nginx</span><span class="chip">Unity / C#</span>
+        </div>
+      </div>
+      <div class="stack__row" data-direction="right" aria-hidden="true">
+        <div class="stack__track">
+          <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">React</span><span class="chip">Vue 3</span><span class="chip">Адаптивная верстка</span><span class="chip">WordPress</span><span class="chip">WooCommerce</span><span class="chip">Elementor</span><span class="chip">Figma</span><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">REST API</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Docker</span><span class="chip">Git</span><span class="chip">Nginx</span><span class="chip">Unity / C#</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ОБО МНЕ ================= -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__card reveal">
+          <div class="about__monogram" aria-hidden="true">DR</div>
+          <div class="about__card-body">
+            <p class="about__name">Даниил Рыбьяков</p>
+            <p class="about__role">Fullstack-разработчик · сайты под ключ</p>
+            <p class="status-pill status-pill--sm">
+              <span class="status-pill__dot" aria-hidden="true"></span>
+              Открыт к проектам
+            </p>
+          </div>
+          <ul class="about__tags">
+            <li>Frontend</li>
+            <li>Backend</li>
+            <li>WordPress</li>
+            <li>Unity</li>
+          </ul>
+        </div>
+
+        <div class="about__text reveal">
+          <p class="section__label"><span>05</span> Обо мне</p>
+          <h2 class="section__title">Один исполнитель<br>вместо трёх подрядчиков</h2>
+          <p>
+            Меня зовут Даниил. Я начинал с Java-бэкенда — Spring Boot, микросервисы,
+            DDD, тесты и безопасность. Поэтому понимаю, как сайт устроен изнутри
+            и что с ним будет, когда вырастет нагрузка.
+          </p>
+          <p>
+            Фронтенд — нативный JavaScript, React и Vue, верстка по макетам любой
+            сложности. Когда бизнесу нужна админка и быстрый запуск, делаю сайты
+            на WordPress и WooCommerce. Параллельно разрабатываю игры на Unity —
+            это про внимание к деталям и производительность.
+          </p>
+          <p>
+            Вы работаете с одним человеком: без менеджеров-посредников, «дизайнер
+            заболел» и переписки между подрядчиками. За дизайн, верстку и логику
+            отвечает тот, кто всё это делает.
+          </p>
+
+          <ul class="about__checks">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Код и доступы остаются у вас</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Фиксированная смета и сроки</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Отвечаю в Telegram в течение дня</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Не пропадаю после сдачи проекта</li>
+          </ul>
+
+          <div class="about__links">
+            <a class="btn btn--ghost btn--sm" href="https://github.com/Daniil2022Ri" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub
+            </a>
+            <a class="btn btn--ghost btn--sm" href="https://daniil2022ri.github.io/Portfolio_Backend/" target="_blank" rel="noopener">
+              Портфолио backend <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="split split--faq">
+          <header class="section__head reveal">
+            <p class="section__label"><span>06</span> FAQ</p>
+            <h2 class="section__title">Вопросы,<br>которые задают чаще всего</h2>
+            <p class="section__lead">
+              Не нашли ответ? Напишите в Telegram — отвечу лично,
+              без ботов и автоответчиков.
+            </p>
+          </header>
+
+          <div class="faq">
+            <details class="faq__item reveal">
+              <summary><span>Сколько стоит сайт?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__answer">
+                <p>Лендинг — от 25 000 ₽, интернет-магазин — от 90 000 ₽. Цена зависит от количества блоков, интеграций и того, есть ли готовый дизайн и тексты. После брифа вы получаете смету с фиксированной суммой — она не растёт по ходу работы.</p>
+              </div>
+            </details>
+
+            <details class="faq__item reveal">
+              <summary><span>Сколько времени занимает разработка?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__answer">
+                <p>MVP-лендинг — 3–5 дней, продающий лендинг — 7–10 дней, интернет-магазин — от 2 недель. Срок зависит в первую очередь от скорости согласований и готовности контента. Сроки фиксируем до старта работ.</p>
+              </div>
+            </details>
+
+            <details class="faq__item reveal">
+              <summary><span>Что нужно от меня?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__answer">
+                <p>Рассказ о задаче и 2–3 сайта, которые вам нравятся. Тексты: если их нет — соберу структуру и подскажу, что и как написать. Логотип, фото и доступы к домену или хостингу — если они уже есть. Всё остальное беру на себя.</p>
+              </div>
+            </details>
+
+            <details class="faq__item reveal">
+              <summary><span>Вы делаете дизайн или только верстку?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__answer">
+                <p>И то, и другое. Если макета нет — собираю прототип и визуальный стиль в Figma. Если есть готовый макет — сверстаю его точно, включая мобильные состояния, и предложу улучшения, если вижу проблему в конверсии.</p>
+              </div>
+            </details>
+
+            <details class="faq__item reveal">
+              <summary><span>WordPress или кастомная разработка?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__answer">
+                <p>WordPress и WooCommerce — когда нужна админка, каталог, быстрый запуск и невысокая стоимость поддержки. Кастом на Java или JavaScript — когда нужна нестандартная логика, высокая нагрузка, интеграции с внешними системами. Подбираю вариант под задачу, а не под то, что мне удобнее.</p>
+              </div>
+            </details>
+
+            <details class="faq__item reveal">
+              <summary><span>Как проходит оплата и есть ли договор?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__answer">
+                <p>Работаю по договору с фиксированным объёмом и сроками. Схема: 50% предоплата, 50% после сдачи. Для крупных проектов — оплата по этапам. Работаю с физлицами и компаниями, при необходимости оформляю самозанятость.</p>
+              </div>
+            </details>
+
+            <details class="faq__item reveal">
+              <summary><span>Можно доработать мой существующий сайт?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__answer">
+                <p>Да. Сначала смотрю код и делаю короткий аудит: что можно починить быстро и недорого, а что дешевле переписать. Дальше — по ситуации: правки, новые блоки, ускорение загрузки или перенос на нормальный хостинг.</p>
+              </div>
+            </details>
+
+            <details class="faq__item reveal">
+              <summary><span>Что после сдачи проекта?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__answer">
+                <p>14 дней бесплатных правок, передача кода и доступов, короткая инструкция по управлению сайтом. Дальше — поддержка по договорённости: обновления, доработки, мониторинг. Клиентов без поддержки не оставляю.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= КОНТАКТЫ ================= -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact">
+          <div class="contact__info reveal">
+            <p class="section__label"><span>07</span> Контакты</p>
+            <h2 class="section__title">Давайте обсудим<br>ваш проект</h2>
+            <p class="contact__lead">
+              Расскажите о задаче — отвечу в течение дня, задам пару вопросов
+              и предложу 2–3 варианта решения со сроками и ценой.
+              Без навязывания и звонков: общаемся текстом в удобном мессенджере.
+            </p>
+
+            <ul class="contact__list">
+              <li>
+                <a class="contact__item contact__item--primary" href="https://t.me/danilRyDeveloperFullStack" target="_blank" rel="noopener">
+                  <span class="contact__icon" aria-hidden="true"><svg class="icon"><use href="#i-telegram"/></svg></span>
+                  <span class="contact__text">
+                    <span class="contact__label">Telegram — самый быстрый способ</span>
+                    <span class="contact__value">@danilRyDeveloperFullStack</span>
+                  </span>
+                  <svg class="icon contact__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                </a>
+              </li>
+              <li>
+                <div class="contact__item">
+                  <span class="contact__icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"/></svg></span>
+                  <span class="contact__text">
+                    <span class="contact__label">Почта для брифов и документов</span>
+                    <a class="contact__value" href="mailto:hhffcgubv@gmail.com">hhffcgubv@gmail.com</a>
+                  </span>
+                  <button class="copy-btn" type="button" data-copy="hhffcgubv@gmail.com" aria-label="Скопировать email">
+                    <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+                  </button>
+                </div>
+              </li>
+              <li>
+                <a class="contact__item" href="https://github.com/Daniil2022Ri" target="_blank" rel="noopener">
+                  <span class="contact__icon" aria-hidden="true"><svg class="icon"><use href="#i-github"/></svg></span>
+                  <span class="contact__text">
+                    <span class="contact__label">Код и проекты</span>
+                    <span class="contact__value">github.com/Daniil2022Ri</span>
+                  </span>
+                  <svg class="icon contact__arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                </a>
+              </li>
+            </ul>
+
+            <p class="contact__hours">
+              <svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>
+              Отвечаю ежедневно с 10:00 до 21:00 (МСК). Выходные — тоже.
+            </p>
+          </div>
+
+          <div class="contact__form-wrap reveal">
+            <form class="form" id="briefForm" novalidate>
+              <div class="form__head">
+                <h3>Заявка на расчёт</h3>
+                <p>Заполните 4 поля — этого хватит, чтобы я вернулся с конкретикой.</p>
+              </div>
+
+              <div class="field">
+                <label for="fName">Как вас зовут <span aria-hidden="true">*</span></label>
+                <input type="text" id="fName" name="name" autocomplete="name" placeholder="Имя или название компании" required>
+                <span class="field__error" data-error-for="fName"></span>
+              </div>
+
+              <div class="field">
+                <label for="fContact">Telegram или email <span aria-hidden="true">*</span></label>
+                <input type="text" id="fContact" name="contact" autocomplete="email" placeholder="@username или mail@example.ru" required>
+                <span class="field__error" data-error-for="fContact"></span>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="fType">Что нужно</label>
+                  <select id="fType" name="type">
+                    <option>Лендинг (MVP)</option>
+                    <option>Продающий лендинг</option>
+                    <option>Корпоративный сайт / визитка</option>
+                    <option>Интернет-магазин</option>
+                    <option>Верстка по макету</option>
+                    <option>Fullstack-приложение</option>
+                    <option>Доработка существующего сайта</option>
+                    <option>Другое</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="fBudget">Бюджет</label>
+                  <select id="fBudget" name="budget">
+                    <option>До 30 000 ₽</option>
+                    <option>30 000–60 000 ₽</option>
+                    <option>60 000–120 000 ₽</option>
+                    <option>Более 120 000 ₽</option>
+                    <option>Пока не определён</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="fAbout">О проекте</label>
+                <textarea id="fAbout" name="about" rows="3" placeholder="Чем занимаетесь, для кого сайт, есть ли макет и тексты, когда нужно запустить"></textarea>
+              </div>
+
+              <label class="checkbox">
+                <input type="checkbox" id="fAgree" name="agree" required>
+                <span class="checkbox__box" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>
+                <span>Согласен на обработку персональных данных согласно <button class="link-inline" type="button" data-open-privacy>политике конфиденциальности</button></span>
+              </label>
+              <span class="field__error" data-error-for="fAgree"></span>
+
+              <button class="btn btn--primary form__submit" type="submit">
+                Отправить заявку
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+              </button>
+
+              <p class="form__hint">
+                Сайт статический, без сервера: после проверки полей заявка
+                откроется готовым текстом — останется отправить её в Telegram или на почту.
+              </p>
+            </form>
+
+            <div class="form-result" id="formResult" hidden aria-live="polite">
+              <div class="form-result__icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></div>
+              <h3>Заявка готова</h3>
+              <p>Скопируйте текст и отправьте любым удобным способом — или сразу нажмите кнопку.</p>
+              <label class="sr-only" for="resultText">Текст заявки</label>
+              <textarea id="resultText" class="form-result__text" rows="9" readonly></textarea>
+              <div class="form-result__actions">
+                <a class="btn btn--primary btn--sm" id="sendTg" href="#" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg> Открыть Telegram
+                </a>
+                <a class="btn btn--ghost btn--sm" id="sendMail" href="#">
+                  <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> Отправить на почту
+                </a>
+                <button class="btn btn--ghost btn--sm" type="button" id="copyResult">
+                  <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> Скопировать
+                </button>
+              </div>
+              <button class="link-inline form-result__reset" type="button" id="resetForm">Заполнить заново</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="#top">
+          <span class="brand__mark" aria-hidden="true">DR</span>
+          <span class="brand__text">
+            <strong>Даниил Рыбьяков</strong>
+            <span>сайты под ключ</span>
+          </span>
+        </a>
+        <p>Лендинги, корпоративные сайты и интернет-магазины. От MVP до полноценного продукта.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <div>
+          <p class="footer__title">Разделы</p>
+          <a href="#services">Услуги</a>
+          <a href="#work">Работы</a>
+          <a href="#process">Процесс</a>
+          <a href="#pricing">Пакеты</a>
+        </div>
+        <div>
+          <p class="footer__title">Связь</p>
+          <a href="https://t.me/danilRyDeveloperFullStack" target="_blank" rel="noopener">Telegram</a>
+          <a href="mailto:hhffcgubv@gmail.com">hhffcgubv@gmail.com</a>
+          <a href="https://github.com/Daniil2022Ri" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://daniil2022ri.github.io/Portfolio_Backend/" target="_blank" rel="noopener">Портфолио</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> Даниил Рыбьяков. Все права защищены.</p>
+      <p class="footer__made">Сделано с нуля: HTML, CSS, JS — без конструкторов</p>
+      <button class="link-inline" type="button" data-open-privacy>Политика конфиденциальности</button>
+    </div>
+  </footer>
+
+  <dialog class="privacy" id="privacyDialog" aria-labelledby="privacyTitle">
+    <div class="privacy__inner">
+      <button class="privacy__close" type="button" data-close-privacy aria-label="Закрыть">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+      <h2 id="privacyTitle">Политика конфиденциальности</h2>
+      <p>Дата обновления: 16 ноября 2026 г.</p>
+      <p>Сайт не собирает и не хранит персональные данные на сервере: у сайта нет базы данных и системы учёта заявок. Всё, что вы вводите в форму, обрабатывается только в вашем браузере.</p>
+      <h3>Какие данные вы вводите</h3>
+      <p>Имя, контакт для связи (Telegram или email), тип проекта, бюджет и описание задачи. Эти данные никуда не отправляются автоматически — вы сами решаете, отправить их в Telegram или на почту.</p>
+      <h3>Передача данных</h3>
+      <p>Отправляя заявку в Telegram или на email, вы передаёте данные соответствующему сервису (Telegram Messenger Inc., Google) на условиях их собственных политик конфиденциальности.</p>
+      <h3>Аналитика и cookie</h3>
+      <p>Сайт не использует рекламные трекеры и не устанавливает cookie для отслеживания. Если вы подключаете Яндекс.Метрику, на странице появится уведомление и ссылка на политику сервиса.</p>
+      <h3>Ваши права</h3>
+      <p>Вы можете запросить удаление переписки и любых данных, отправленных по вашей инициативе, написав на <a href="mailto:hhffcgubv@gmail.com">hhffcgubv@gmail.com</a>.</p>
+      <button class="btn btn--ghost btn--sm" type="button" data-close-privacy>Понятно</button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://daniil-rybiakov.ru/#person",
+        "name": "Даниил Рыбьяков",
+        "alternateName": "Daniil Rybiakov",
+        "jobTitle": "Fullstack-разработчик",
+        "email": "mailto:hhffcgubv@gmail.com",
+        "url": "https://daniil-rybiakov.ru/",
+        "sameAs": [
+          "https://github.com/Daniil2022Ri",
+          "https://daniil2022ri.github.io/Portfolio_Backend/",
+          "https://t.me/danilRyDeveloperFullStack"
+        ],
+        "knowsAbout": ["Разработка сайтов", "WordPress", "WooCommerce", "JavaScript", "React", "Vue", "Java", "Spring Boot", "Unity"]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://daniil-rybiakov.ru/#business",
+        "name": "Даниил Рыбьяков — разработка сайтов",
+        "description": "Создание лендингов, корпоративных сайтов и интернет-магазинов под ключ. Верстка по макету, WordPress и WooCommerce, fullstack-разработка.",
+        "url": "https://daniil-rybiakov.ru/",
+        "email": "hhffcgubv@gmail.com",
+        "founder": { "@id": "https://daniil-rybiakov.ru/#person" },
+        "areaServed": { "@type": "Country", "name": "Россия" },
+        "priceRange": "от 25 000 ₽",
+        "currenciesAccepted": "RUB",
+        "paymentAccepted": "Перевод, банковская карта",
+        "sameAs": ["https://github.com/Daniil2022Ri", "https://t.me/danilRyDeveloperFullStack"]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://daniil-rybiakov.ru/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Сколько стоит сайт?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Лендинг — от 25 000 ₽, интернет-магазин — от 90 000 ₽. Итоговая цена зависит от количества блоков, интеграций и наличия готового дизайна и текстов. После брифа вы получаете смету с фиксированной суммой." }
+          },
+          {
+            "@type": "Question",
+            "name": "Сколько времени занимает разработка?",
+            "acceptedAnswer": { "@type": "Answer", "text": "MVP-лендинг — 3–5 дней, продающий лендинг — 7–10 дней, интернет-магазин — от 2 недель. Сроки фиксируем до старта работ." }
+          },
+          {
+            "@type": "Question",
+            "name": "WordPress или кастомная разработка?",
+            "acceptedAnswer": { "@type": "Answer", "text": "WordPress и WooCommerce — когда нужна админка, каталог, быстрый запуск. Кастом на Java или JavaScript — когда нужна нестандартная логика, высокая нагрузка и интеграции." }
+          },
+          {
+            "@type": "Question",
+            "name": "Как проходит оплата?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Работа по договору: 50% предоплата, 50% после сдачи. Для крупных проектов — оплата по этапам." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</body>
+</html>
