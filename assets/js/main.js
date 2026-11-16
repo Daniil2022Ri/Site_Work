@@ -466,4 +466,227 @@
       }, prefersReduced ? 0 : 520);
     });
   });
+  /* ---------- Hero: карусель живых кейсов ---------- */
+  var heroMock = $('#heroMock');
+
+  if (heroMock) {
+    var slides = $$('.mock__slide', heroMock);
+    var slideTabs = $$('.mock__tab', heroMock);
+    var mockUrl = $('#mockUrl');
+    var slideIndex = 0;
+    var slideTimer = null;
+    var slidePaused = false;
+
+    var showSlide = function (index) {
+      slideIndex = (index + slides.length) % slides.length;
+      slides.forEach(function (slide, i) {
+        slide.classList.toggle('is-active', i === slideIndex);
+      });
+      slideTabs.forEach(function (tab, i) {
+        var active = i === slideIndex;
+        tab.classList.toggle('is-active', active);
+        tab.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      if (mockUrl) mockUrl.textContent = slides[slideIndex].getAttribute('data-url') || '';
+    };
+
+    var stopSlides = function () {
+      if (slideTimer) {
+        window.clearInterval(slideTimer);
+        slideTimer = null;
+      }
+    };
+
+    var startSlides = function () {
+      stopSlides();
+      if (prefersReduced || slides.length < 2) return;
+      slideTimer = window.setInterval(function () {
+        if (!slidePaused) showSlide(slideIndex + 1);
+      }, 5200);
+    };
+
+    slideTabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        showSlide(Number(tab.getAttribute('data-slide')) || 0);
+        startSlides();
+      });
+    });
+
+    heroMock.addEventListener('mouseenter', function () { slidePaused = true; });
+    heroMock.addEventListener('mouseleave', function () { slidePaused = false; });
+    heroMock.addEventListener('focusin', function () { slidePaused = true; });
+    heroMock.addEventListener('focusout', function () { slidePaused = false; });
+
+    showSlide(0);
+    startSlides();
+  }
+
+  /* ---------- Калькулятор стоимости ---------- */
+  var calc = $('#calc');
+
+  if (calc) {
+    var CALC_TYPES = {
+      landing: { name: 'Лендинг', base: 25000, days: 5, perPage: 4000, units: ['секция', 'секции', 'секций'] },
+      corporate: { name: 'Корпоративный сайт', base: 60000, days: 10, perPage: 6000, units: ['страница', 'страницы', 'страниц'] },
+      shop: { name: 'Интернет-магазин', base: 90000, days: 14, perPage: 7000, units: ['страница', 'страницы', 'страниц'] },
+      app: { name: 'Веб-приложение', base: 150000, days: 25, perPage: 9000, units: ['экран', 'экрана', 'экранов'] }
+    };
+
+    var pagesInput = $('#calcPages');
+    var pagesOut = $('#calcPagesOut');
+    var calcMin = $('#calcMin');
+    var calcMax = $('#calcMax');
+    var calcTerm = $('#calcTerm');
+    var calcList = $('#calcList');
+    var calcCta = $('#calcCta');
+
+    var plural = function (n, forms) {
+      var abs = Math.abs(n) % 100;
+      var last = abs % 10;
+      if (abs > 10 && abs < 20) return forms[2];
+      if (last > 1 && last < 5) return forms[1];
+      if (last === 1) return forms[0];
+      return forms[2];
+    };
+
+    var formatNumber = function (value) {
+      return new Intl.NumberFormat('ru-RU').format(value);
+    };
+
+    var roundTo = function (value, step) {
+      return Math.round(value / step) * step;
+    };
+
+    var getType = function () {
+      var checked = calc.querySelector('input[name="calcType"]:checked');
+      return CALC_TYPES[checked ? checked.value : 'landing'];
+    };
+
+    var getExtras = function () {
+      return $$('input[name="calcExtra"]:checked', calc).map(function (input) {
+        var label = input.closest('.opt');
+        return {
+          name: label ? label.querySelector('span').textContent.trim() : input.value,
+          price: Number(input.getAttribute('data-price')) || 0,
+          days: Number(input.getAttribute('data-days')) || 0
+        };
+      });
+    };
+
+    var renderCalc = function () {
+      var type = getType();
+      var pages = Number(pagesInput.value);
+      var extras = getExtras();
+      var urgencyInput = calc.querySelector('input[name="calcUrgency"]:checked');
+      var urgent = urgencyInput && urgencyInput.value === 'fast';
+
+      var extraSum = extras.reduce(function (sum, item) { return sum + item.price; }, 0);
+      var extraDays = extras.reduce(function (sum, item) { return sum + item.days; }, 0);
+      var pageCost = (pages - 1) * type.perPage;
+
+      var base = type.base + pageCost + extraSum;
+      if (urgent) base = Math.round(base * 1.3);
+
+      var min = roundTo(base, 1000);
+      var max = roundTo(base * 1.25, 1000);
+
+      var days = type.days + Math.ceil(extraDays * 0.8) + Math.ceil((pages - 1) / 3);
+      if (urgent) days = Math.ceil(days * 0.75);
+      var daysMax = Math.ceil(days * 1.4);
+
+      calcMin.textContent = formatNumber(min);
+      calcMax.textContent = formatNumber(max);
+      calcTerm.textContent = days + '–' + daysMax + ' ' + plural(daysMax, ['день', 'дня', 'дней']);
+
+      var items = [type.name + ' · ' + pages + ' ' + plural(pages, type.units)];
+      extras.forEach(function (item) { items.push(item.name); });
+      if (urgent) items.push('Срочная разработка');
+      items.push('Адаптив, SEO-база и аналитика');
+
+      calcList.innerHTML = items.map(function (text) { return '<li>' + text + '</li>'; }).join('');
+
+      var percent = ((pages - 1) / (Number(pagesInput.max) - 1)) * 100;
+      pagesInput.style.setProperty('--fill', percent + '%');
+      if (pagesOut) pagesOut.textContent = String(pages);
+
+      if (calcCta) {
+        calcCta.setAttribute('data-min', String(min));
+        calcCta.setAttribute('data-max', String(max));
+        calcCta.setAttribute('data-summary', items.join(' · ') + ' — ' + formatNumber(min) + '–' + formatNumber(max) + ' ₽, срок ' + days + '–' + daysMax + ' ' + plural(daysMax, ['день', 'дня', 'дней']));
+      }
+    };
+
+    calc.addEventListener('input', renderCalc);
+    calc.addEventListener('change', renderCalc);
+    renderCalc();
+
+    if (calcCta) {
+      calcCta.addEventListener('click', function () {
+        var summary = calcCta.getAttribute('data-summary') || '';
+        var min = Number(calcCta.getAttribute('data-min')) || 0;
+        var type = getType();
+        var typeSelect = $('#fType');
+        var budgetSelect = $('#fBudget');
+        var about = $('#fAbout');
+        var contact = $('#contact');
+
+        if (typeSelect) {
+          var mapping = {
+            landing: 'Продающий лендинг',
+            corporate: 'Корпоративный сайт / визитка',
+            shop: 'Интернет-магазин',
+            app: 'Fullstack-приложение'
+          };
+          var desired = mapping[(calc.querySelector('input[name="calcType"]:checked') || {}).value] || 'Лендинг (MVP)';
+          if ($$('option', typeSelect).some(function (o) { return o.value === desired; })) typeSelect.value = desired;
+        }
+
+        if (budgetSelect) {
+          var budget = min < 30000 ? 'До 30 000 ₽'
+            : min < 60000 ? '30 000–60 000 ₽'
+              : min < 120000 ? '60 000–120 000 ₽'
+                : 'Более 120 000 ₽';
+          budgetSelect.value = budget;
+        }
+
+        if (about && !about.value.trim()) {
+          about.value = 'Расчёт с сайта: ' + summary;
+        }
+
+        if (contact) contact.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
+        window.setTimeout(function () {
+          var nameField = $('#fName');
+          if (nameField) nameField.focus({ preventScroll: true });
+        }, prefersReduced ? 0 : 520);
+      });
+    }
+  }
+
+  /* ---------- Липкая панель на мобильных ---------- */
+  var ctaBar = $('#ctaBar');
+  var contactSection = $('#contact');
+
+  if (ctaBar) {
+    var hideBarNearContact = false;
+
+    var updateCtaBar = function () {
+      var y = window.scrollY || window.pageYOffset;
+      var visible = y > 640 && !hideBarNearContact;
+      ctaBar.classList.toggle('is-visible', visible);
+    };
+
+    if (contactSection && 'IntersectionObserver' in window) {
+      var contactObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          hideBarNearContact = entry.isIntersecting;
+          updateCtaBar();
+        });
+      }, { threshold: 0.12 });
+
+      contactObserver.observe(contactSection);
+    }
+
+    window.addEventListener('scroll', updateCtaBar, { passive: true });
+    updateCtaBar();
+  }
 })();

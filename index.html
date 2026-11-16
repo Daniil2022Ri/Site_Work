@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Даниил Рыбьяков — создание сайтов, лендингов и интернет-магазинов под ключ</title>
-  <meta name="description" content="Разработка лендингов, корпоративных сайтов и интернет-магазинов под ключ: прототип, дизайн, верстка, WordPress/WooCommerce и fullstack-разработка. От MVP до полноценного продукта.">
+  <title>Разработка сайтов под ключ — лендинги, магазины, fullstack · Даниил Рыбьяков</title>
+  <meta name="description" content="Создаю сайты, которые приносят заявки: лендинги, корпоративные сайты и интернет-магазины под ключ. Прототип, дизайн, верстка, WordPress и WooCommerce, fullstack. Фиксированная смета, работа по договору.">
   <meta name="author" content="Daniil Rybiakov">
   <meta name="theme-color" content="#07080b">
   <meta name="format-detection" content="telephone=no">
@@ -16,7 +16,7 @@
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="Даниил Рыбьяков — разработка сайтов">
   <meta property="og:title" content="Сайты, которые приводят клиентов — Даниил Рыбьяков">
-  <meta property="og:description" content="Лендинги, корпоративные сайты и интернет-магазины под ключ. Один исполнитель: дизайн, верстка, WordPress/WooCommerce, fullstack.">
+  <meta property="og:description" content="Лендинги, корпоративные сайты и интернет-магазины под ключ. Один исполнитель: дизайн, верстка, WordPress и WooCommerce, fullstack.">
   <meta property="og:url" content="https://daniil-rybiakov.ru/">
   <meta property="og:image" content="https://daniil-rybiakov.ru/assets/img/og-cover.jpg">
   <meta property="og:image:width" content="1200">
@@ -68,7 +68,7 @@
       <nav class="nav" id="nav" aria-label="Основная навигация">
         <a href="#services">Услуги</a>
         <a href="#work">Работы</a>
-        <a href="#process">Процесс</a>
+        <a href="#calc">Расчёт</a>
         <a href="#pricing">Пакеты</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Контакты</a>
@@ -91,11 +91,12 @@
     <nav aria-label="Мобильная навигация">
       <a href="#services"><span>01</span>Услуги</a>
       <a href="#work"><span>02</span>Работы</a>
-      <a href="#process"><span>03</span>Процесс</a>
-      <a href="#pricing"><span>04</span>Пакеты</a>
-      <a href="#about"><span>05</span>Обо мне</a>
-      <a href="#faq"><span>06</span>FAQ</a>
-      <a href="#contact"><span>07</span>Контакты</a>
+      <a href="#calc"><span>03</span>Расчёт</a>
+      <a href="#process"><span>04</span>Процесс</a>
+      <a href="#pricing"><span>05</span>Пакеты</a>
+      <a href="#about"><span>06</span>Обо мне</a>
+      <a href="#faq"><span>07</span>FAQ</a>
+      <a href="#contact"><span>08</span>Контакты</a>
     </nav>
     <div class="mobile-menu__footer">
       <a class="btn btn--primary" href="#contact">Обсудить проект</a>
@@ -159,18 +160,34 @@
         </div>
 
         <div class="hero__visual">
-          <div class="mock">
+          <div class="mock" id="heroMock">
             <div class="mock__bar">
               <span class="mock__dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="mock__url">wanderlust — лендинг турагентства</span>
+              <span class="mock__url" id="mockUrl">wanderlust — лендинг турагентства</span>
+              <span class="mock__live"><i aria-hidden="true"></i>живой кейс</span>
             </div>
-            <img src="assets/img/cases/wanderlust.webp" width="1200" height="750" alt="Лендинг турагентства Wanderlust: тёмный герой-блок с направлениями и ценами" fetchpriority="high">
-            <div class="mock__shine" aria-hidden="true"></div>
-          </div>
 
-          <div class="float-card float-card--mini" aria-hidden="true">
-            <img src="assets/img/cases/kickstore.webp" width="1200" height="750" alt="" loading="lazy">
-            <span class="float-card__label">Магазин кроссовок · React</span>
+            <div class="mock__stage">
+              <img class="mock__slide is-active" data-url="wanderlust — лендинг турагентства" data-tab="0"
+                   src="assets/img/cases/wanderlust.webp" width="1200" height="750" fetchpriority="high"
+                   alt="Лендинг турагентства Wanderlust: тёмный герой-блок с направлениями и ценами">
+              <img class="mock__slide" data-url="techstore — магазин гаджетов" data-tab="1"
+                   src="assets/img/cases/techstore.webp" width="1200" height="750" loading="lazy"
+                   alt="TechStore — интернет-магазин гаджетов с корзиной">
+              <img class="mock__slide" data-url="kickstore — магазин кроссовок" data-tab="2"
+                   src="assets/img/cases/kickstore.webp" width="1200" height="750" loading="lazy"
+                   alt="KickStore — магазин кроссовок с карточками брендов">
+              <img class="mock__slide" data-url="currencyhub — конвертер валют" data-tab="3"
+                   src="assets/img/cases/currencyhub.webp" width="1200" height="750" loading="lazy"
+                   alt="CurrencyHub — конвертер валют с живыми курсами">
+            </div>
+
+            <div class="mock__tabs" role="group" aria-label="Превью живых кейсов">
+              <button class="mock__tab is-active" type="button" data-slide="0" aria-pressed="true">Wanderlust</button>
+              <button class="mock__tab" type="button" data-slide="1" aria-pressed="false">TechStore</button>
+              <button class="mock__tab" type="button" data-slide="2" aria-pressed="false">KickStore</button>
+              <button class="mock__tab" type="button" data-slide="3" aria-pressed="false">CurrencyHub</button>
+            </div>
           </div>
 
           <ul class="hero__chips" aria-label="Что входит в работу">
@@ -179,6 +196,68 @@
             <li>Анимации</li>
             <li>WordPress / WooCommerce</li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ДОВЕРИЕ ================= -->
+    <section class="trust" aria-label="Условия работы">
+      <div class="container trust__inner">
+        <p class="trust__item"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Работа по договору</p>
+        <p class="trust__item"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Фиксированная смета и сроки</p>
+        <p class="trust__item"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Код и доступы остаются у вас</p>
+        <p class="trust__item"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> 14 дней правок бесплатно</p>
+      </div>
+    </section>
+
+    <!-- ================= ПРОБЛЕМА ================= -->
+    <section class="section pains" id="pains">
+      <div class="container">
+        <div class="pains__layout">
+          <header class="section__head pains__head reveal">
+            <p class="section__label"><span>00</span> Проблема</p>
+            <h2 class="section__title">Красивый сайт —<br>не то же самое, что сайт,<br><span class="grad">который продаёт</span></h2>
+            <p class="section__lead">
+              Заявки приносит не картинка, а структура: понятный оффер, доверие,
+              быстрая загрузка и удобная форма. Вот что чаще всего мешает сайту
+              зарабатывать — и что я исправляю в первую очередь.
+            </p>
+          </header>
+
+          <div class="pains__grid">
+            <article class="pain reveal">
+              <span class="pain__num" aria-hidden="true">01</span>
+              <h3>Сайт есть, а заявок нет</h3>
+              <p>Посетитель не понимает за 5 секунд, что вы продаёте и почему вам можно доверять. Красивый дизайн этого не исправляет.</p>
+            </article>
+            <article class="pain reveal">
+              <span class="pain__num" aria-hidden="true">02</span>
+              <h3>На телефоне всё разъезжается</h3>
+              <p>Больше половины трафика — смартфоны. Если меню не открывается, а кнопка меньше пальца, человек уходит к конкуренту.</p>
+            </article>
+            <article class="pain reveal">
+              <span class="pain__num" aria-hidden="true">03</span>
+              <h3>Грузится дольше трёх секунд</h3>
+              <p>Тяжёлые картинки, лишние скрипты и конструкторы съедают конверсию ещё до того, как человек увидел оффер.</p>
+            </article>
+            <article class="pain reveal">
+              <span class="pain__num" aria-hidden="true">04</span>
+              <h3>Сделали на конструкторе — нечего менять</h3>
+              <p>Любой нестандартный блок стоит как полсайта, а перенести сайт к другому разработчику — отдельный квест.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="pains__foot reveal">
+          <p>
+            Всё это решается до первой строки кода — на этапе задачи и структуры.
+            Поэтому я начинаю не с «нарисуем красиво», а с вопроса: кто ваш клиент
+            и что должно произойти на сайте, чтобы он оставил заявку.
+          </p>
+          <div class="pains__actions">
+            <a class="btn btn--primary btn--sm" href="#calc">Рассчитать стоимость <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="link" href="#process">Как я работаю <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
         </div>
       </div>
     </section>
@@ -208,6 +287,7 @@
               <li>Формы + Telegram или CRM</li>
               <li>Метрика и цели</li>
             </ul>
+            <p class="service__price">от 25 000 ₽</p>
           </article>
 
           <article class="service reveal">
@@ -221,6 +301,7 @@
               <li>Оплата и доставка</li>
               <li>Обучение админке</li>
             </ul>
+            <p class="service__price">от 90 000 ₽</p>
           </article>
 
           <article class="service reveal">
@@ -234,6 +315,7 @@
               <li>Блог и новости</li>
               <li>Формы и карты</li>
             </ul>
+            <p class="service__price">от 60 000 ₽</p>
           </article>
 
           <article class="service reveal">
@@ -247,6 +329,7 @@
               <li>Анимации и интерактив</li>
               <li>Кроссбраузерность</li>
             </ul>
+            <p class="service__price">от 20 000 ₽</p>
           </article>
 
           <article class="service reveal">
@@ -260,6 +343,7 @@
               <li>PostgreSQL, Redis</li>
               <li>Авторизация и роли</li>
             </ul>
+            <p class="service__price">от 150 000 ₽</p>
           </article>
 
           <article class="service reveal">
@@ -273,7 +357,30 @@
               <li>Новые блоки и страницы</li>
               <li>Перенос на хостинг</li>
             </ul>
+            <p class="service__price">от 8 000 ₽</p>
           </article>
+        </div>
+
+        <div class="included reveal">
+          <p class="included__title">Что входит в любой проект</p>
+          <ul class="included__list">
+            <li>
+              <b>Адаптив 320–1920</b>
+              <span>Проверяю на реальных экранах, а не только в эмуляторе</span>
+            </li>
+            <li>
+              <b>Скорость и Core Web Vitals</b>
+              <span>Сжимаю картинки, шрифты и анимации до нормальных метрик</span>
+            </li>
+            <li>
+              <b>SEO-база</b>
+              <span>Семантика, мета-теги, Open Graph, микроразметка</span>
+            </li>
+            <li>
+              <b>Аналитика и цели</b>
+              <span>Метрика, события на кнопках и понятный отчёт по заявкам</span>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
@@ -448,12 +555,109 @@
       </div>
     </section>
 
+    <!-- ================= CTA ================= -->
+    <section class="cta-band" aria-label="Обсудить проект">
+      <div class="container">
+        <div class="cta-band__inner reveal">
+          <div class="cta-band__text">
+            <p class="cta-band__label">// следующий кейс — ваш</p>
+            <h2>Понравился какой-то кейс?</h2>
+            <p>Сделаю такой же — только под ваш бизнес: с вашими текстами, ценами и логикой продаж. Начнём с 30-минутного брифа.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary" href="#contact">Обсудить проект <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost" href="#calc">Рассчитать стоимость</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= РАСЧЁТ ================= -->
+    <section class="section calc-section" id="calc">
+      <div class="container">
+        <header class="section__head section__head--center reveal">
+          <p class="section__label"><span>03</span> Расчёт</p>
+          <h2 class="section__title">Сколько будет стоить ваш сайт</h2>
+          <p class="section__lead">
+            Соберите проект из блоков — сразу увидите вилку цены и срок.
+            Точную смету посчитаю после брифа: бесплатно и без обязательств.
+          </p>
+        </header>
+
+        <div class="calc reveal">
+          <div class="calc__controls">
+            <fieldset class="calc__group">
+              <legend>Тип сайта</legend>
+              <div class="calc__options calc__options--type">
+                <label class="opt"><input type="radio" name="calcType" value="landing" checked><span>Лендинг</span></label>
+                <label class="opt"><input type="radio" name="calcType" value="corporate"><span>Корпоративный</span></label>
+                <label class="opt"><input type="radio" name="calcType" value="shop"><span>Магазин</span></label>
+                <label class="opt"><input type="radio" name="calcType" value="app"><span>Веб-приложение</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc__group">
+              <legend>Страниц или секций</legend>
+              <div class="calc__range">
+                <input type="range" id="calcPages" min="1" max="15" step="1" value="1" aria-describedby="calcPagesOut">
+                <output id="calcPagesOut" for="calcPages">1</output>
+              </div>
+              <p class="calc__hint">Для лендинга это блоки, для сайта и магазина — страницы.</p>
+            </fieldset>
+
+            <fieldset class="calc__group">
+              <legend>Что ещё понадобится</legend>
+              <div class="calc__options calc__options--extras">
+                <label class="opt opt--check"><input type="checkbox" name="calcExtra" value="design" data-price="25000" data-days="3"><span>Дизайн с нуля</span></label>
+                <label class="opt opt--check"><input type="checkbox" name="calcExtra" value="copy" data-price="9000" data-days="2"><span>Тексты и офферы</span></label>
+                <label class="opt opt--check"><input type="checkbox" name="calcExtra" value="motion" data-price="8000" data-days="1"><span>Анимации</span></label>
+                <label class="opt opt--check"><input type="checkbox" name="calcExtra" value="crm" data-price="7000" data-days="1"><span>CRM или Telegram</span></label>
+                <label class="opt opt--check"><input type="checkbox" name="calcExtra" value="pay" data-price="12000" data-days="2"><span>Онлайн-оплата</span></label>
+                <label class="opt opt--check"><input type="checkbox" name="calcExtra" value="i18n" data-price="15000" data-days="2"><span>Мультиязычность</span></label>
+                <label class="opt opt--check"><input type="checkbox" name="calcExtra" value="seo" data-price="6000" data-days="1"><span>SEO-структура</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc__group">
+              <legend>Сроки</legend>
+              <div class="calc__options calc__options--urgency">
+                <label class="opt"><input type="radio" name="calcUrgency" value="normal" checked><span>Обычные</span></label>
+                <label class="opt"><input type="radio" name="calcUrgency" value="fast"><span>Срочно, +30%</span></label>
+              </div>
+            </fieldset>
+          </div>
+
+          <aside class="calc__summary">
+            <p class="calc__label">Ориентировочная стоимость</p>
+            <p class="calc__price" aria-live="polite">
+              <span id="calcMin">25 000</span><i>–</i><span id="calcMax">33 000</span><em>₽</em>
+            </p>
+            <p class="calc__term">Срок: <b id="calcTerm">5–7 дней</b></p>
+
+            <ul class="calc__list" id="calcList">
+              <li>Лендинг · 1 секция</li>
+            </ul>
+
+            <button class="btn btn--primary calc__cta" type="button" id="calcCta">
+              Получить точную смету
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </button>
+
+            <p class="calc__note">
+              Это вилка для планирования бюджета, а не оферта.
+              Финальная сумма и сроки фиксируются в договоре после брифа.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= ПРОЦЕСС ================= -->
     <section class="section" id="process">
       <div class="container">
         <div class="split">
           <header class="section__head section__head--sticky reveal">
-            <p class="section__label"><span>03</span> Процесс</p>
+            <p class="section__label"><span>04</span> Процесс</p>
             <h2 class="section__title">Понятные этапы<br>и фиксированные сроки</h2>
             <p class="section__lead">
               Вы всегда знаете, на каком этапе проект, что происходит сейчас
@@ -527,7 +731,7 @@
     <section class="section section--alt" id="pricing">
       <div class="container">
         <header class="section__head section__head--center reveal">
-          <p class="section__label"><span>04</span> Пакеты</p>
+          <p class="section__label"><span>05</span> Пакеты</p>
           <h2 class="section__title">Сколько стоит сайт</h2>
           <p class="section__lead">
             Ниже — стартовые цены, чтобы вы могли прикинуть бюджет. Итоговая
@@ -603,6 +807,56 @@
           Работаю по договору. Оплата: 50% предоплата, 50% после сдачи. Домен, хостинг
           и платные сервисы оплачиваются отдельно по фактической стоимости.
         </p>
+
+        <div class="compare reveal" id="compare">
+          <div class="compare__head">
+            <h3>Конструктор или индивидуальная разработка</h3>
+            <p>Честно: где шаблон выигрывает, а где вы теряете деньги и время.</p>
+          </div>
+          <div class="compare__scroll">
+            <table class="compare__table">
+              <thead>
+                <tr>
+                  <th scope="col">Параметр</th>
+                  <th scope="col">Конструктор</th>
+                  <th scope="col">Индивидуальная разработка</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Скорость загрузки</th>
+                  <td>Готовый шаблон с лишним кодом и скриптами</td>
+                  <td class="is-plus">Лёгкий код и сжатые картинки</td>
+                </tr>
+                <tr>
+                  <th scope="row">Уникальность</th>
+                  <td>Как у тысяч других сайтов на этом шаблоне</td>
+                  <td class="is-plus">Дизайн под ваш бренд и задачу</td>
+                </tr>
+                <tr>
+                  <th scope="row">SEO</th>
+                  <td>Ограниченная структура и разметка</td>
+                  <td class="is-plus">Семантика, скорость, микроразметка</td>
+                </tr>
+                <tr>
+                  <th scope="row">Правки</th>
+                  <td>Через редактор платформы, с ограничениями</td>
+                  <td class="is-plus">Меняю блоки, страницы и логику</td>
+                </tr>
+                <tr>
+                  <th scope="row">Владение</th>
+                  <td>Сайт живёт внутри платформы и подписки</td>
+                  <td class="is-plus">Код и доступы остаются у вас</td>
+                </tr>
+                <tr>
+                  <th scope="row">Стоимость владения</th>
+                  <td>Подписка каждый месяц, тариф растёт с трафиком</td>
+                  <td class="is-plus">Хостинг и домен — от 300 ₽ в месяц</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -643,7 +897,7 @@
         </div>
 
         <div class="about__text reveal">
-          <p class="section__label"><span>05</span> Обо мне</p>
+          <p class="section__label"><span>06</span> Обо мне</p>
           <h2 class="section__title">Один исполнитель<br>вместо трёх подрядчиков</h2>
           <p>
             Меня зовут Даниил. Я начинал с Java-бэкенда — Spring Boot, микросервисы,
@@ -686,7 +940,7 @@
       <div class="container">
         <div class="split split--faq">
           <header class="section__head reveal">
-            <p class="section__label"><span>06</span> FAQ</p>
+            <p class="section__label"><span>07</span> FAQ</p>
             <h2 class="section__title">Вопросы,<br>которые задают чаще всего</h2>
             <p class="section__lead">
               Не нашли ответ? Напишите в Telegram — отвечу лично,
@@ -750,6 +1004,20 @@
                 <p>14 дней бесплатных правок, передача кода и доступов, короткая инструкция по управлению сайтом. Дальше — поддержка по договорённости: обновления, доработки, мониторинг. Клиентов без поддержки не оставляю.</p>
               </div>
             </details>
+
+            <details class="faq__item reveal">
+              <summary><span>А если мне не понравится дизайн?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__answer">
+                <p>До отрисовки мы согласуем структуру и референсы, поэтому «совсем не то» почти исключено. На этапе дизайна включены два круга правок: меняем цвета, шрифты, отступы и композицию, пока не станет так, как вы хотите. Правки по ходу верстки — тоже без доплат.</p>
+              </div>
+            </details>
+
+            <details class="faq__item reveal">
+              <summary><span>Вы работаете с другими городами и странами?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+              <div class="faq__answer">
+                <p>Да, всё удалённо: общение в Telegram, созвоны по необходимости, документы и оплата по договору или счёту. Разница часовых поясов не проблема — подстраиваюсь под удобное время. География клиентов — Россия и русскоязычные проекты за рубежом.</p>
+              </div>
+            </details>
           </div>
         </div>
       </div>
@@ -760,7 +1028,7 @@
       <div class="container">
         <div class="contact">
           <div class="contact__info reveal">
-            <p class="section__label"><span>07</span> Контакты</p>
+            <p class="section__label"><span>08</span> Контакты</p>
             <h2 class="section__title">Давайте обсудим<br>ваш проект</h2>
             <p class="contact__lead">
               Расскажите о задаче — отвечу в течение дня, задам пару вопросов
@@ -845,11 +1113,11 @@
                 <div class="field">
                   <label for="fBudget">Бюджет</label>
                   <select id="fBudget" name="budget">
+                    <option>Пока не определён</option>
                     <option>До 30 000 ₽</option>
                     <option>30 000–60 000 ₽</option>
                     <option>60 000–120 000 ₽</option>
                     <option>Более 120 000 ₽</option>
-                    <option>Пока не определён</option>
                   </select>
                 </div>
               </div>
@@ -920,8 +1188,10 @@
           <p class="footer__title">Разделы</p>
           <a href="#services">Услуги</a>
           <a href="#work">Работы</a>
+          <a href="#calc">Расчёт стоимости</a>
           <a href="#process">Процесс</a>
           <a href="#pricing">Пакеты</a>
+          <a href="#faq">FAQ</a>
         </div>
         <div>
           <p class="footer__title">Связь</p>
@@ -962,6 +1232,17 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <div class="cta-bar" id="ctaBar">
+    <a class="cta-bar__btn" href="https://t.me/danilRyDeveloperFullStack" target="_blank" rel="noopener">
+      <svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg>
+      Telegram
+    </a>
+    <a class="cta-bar__btn cta-bar__btn--primary" href="#calc">
+      Рассчитать сайт
+      <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+    </a>
+  </div>
+
   <script src="assets/js/main.js" defer></script>
 
   <script type="application/ld+json">
@@ -995,6 +1276,12 @@
         "priceRange": "от 25 000 ₽",
         "currenciesAccepted": "RUB",
         "paymentAccepted": "Перевод, банковская карта",
+        "makesOffer": [
+          { "@type": "Offer", "priceCurrency": "RUB", "price": "25000", "itemOffered": { "@type": "Service", "name": "MVP-лендинг" } },
+          { "@type": "Offer", "priceCurrency": "RUB", "price": "45000", "itemOffered": { "@type": "Service", "name": "Продающий лендинг" } },
+          { "@type": "Offer", "priceCurrency": "RUB", "price": "90000", "itemOffered": { "@type": "Service", "name": "Интернет-магазин" } },
+          { "@type": "Offer", "priceCurrency": "RUB", "price": "20000", "itemOffered": { "@type": "Service", "name": "Верстка по макету" } }
+        ],
         "sameAs": ["https://github.com/Daniil2022Ri", "https://t.me/danilRyDeveloperFullStack"]
       },
       {
@@ -1020,6 +1307,16 @@
             "@type": "Question",
             "name": "Как проходит оплата?",
             "acceptedAnswer": { "@type": "Answer", "text": "Работа по договору: 50% предоплата, 50% после сдачи. Для крупных проектов — оплата по этапам." }
+          },
+          {
+            "@type": "Question",
+            "name": "Что если мне не понравится дизайн?",
+            "acceptedAnswer": { "@type": "Answer", "text": "До отрисовки согласуем структуру и референсы. На этапе дизайна включены два круга правок, дальнейшие правки по верстке — без доплат." }
+          },
+          {
+            "@type": "Question",
+            "name": "Вы работаете с другими городами и странами?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Да, всё удалённо: общение в Telegram, документы и оплата по договору или счёту. Работаю с клиентами из России и русскоязычными проектами за рубежом." }
           }
         ]
       }
