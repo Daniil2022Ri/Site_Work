@@ -526,10 +526,10 @@
 
   if (calc) {
     var CALC_TYPES = {
-      landing: { name: 'Лендинг', base: 25000, days: 5, perPage: 4000, units: ['секция', 'секции', 'секций'] },
-      corporate: { name: 'Корпоративный сайт', base: 60000, days: 10, perPage: 6000, units: ['страница', 'страницы', 'страниц'] },
-      shop: { name: 'Интернет-магазин', base: 90000, days: 14, perPage: 7000, units: ['страница', 'страницы', 'страниц'] },
-      app: { name: 'Веб-приложение', base: 150000, days: 25, perPage: 9000, units: ['экран', 'экрана', 'экранов'] }
+      landing: { name: 'Лендинг', base: 3000, days: 2, perPage: 1000, units: ['страница', 'страницы', 'страниц'] },
+      corporate: { name: 'Корпоративный сайт на CMS', base: 5000, days: 4, perPage: 1000, units: ['страница', 'страницы', 'страниц'] },
+      shop: { name: 'Интернет-магазин', base: 15000, days: 10, perPage: 1500, units: ['страница', 'страницы', 'страниц'] },
+      app: { name: 'Веб-приложение', base: 30000, days: 30, perPage: 3000, units: ['экран', 'экрана', 'экранов'] }
     };
 
     var pagesInput = $('#calcPages');
@@ -568,6 +568,7 @@
         return {
           name: label ? label.querySelector('span').textContent.trim() : input.value,
           price: Number(input.getAttribute('data-price')) || 0,
+          discount: Number(input.getAttribute('data-discount')) || 0,
           days: Number(input.getAttribute('data-days')) || 0
         };
       });
@@ -581,10 +582,11 @@
       var urgent = urgencyInput && urgencyInput.value === 'fast';
 
       var extraSum = extras.reduce(function (sum, item) { return sum + item.price; }, 0);
+      var discountSum = extras.reduce(function (sum, item) { return sum + item.discount; }, 0);
       var extraDays = extras.reduce(function (sum, item) { return sum + item.days; }, 0);
       var pageCost = (pages - 1) * type.perPage;
 
-      var base = type.base + pageCost + extraSum;
+      var base = Math.max(type.base + pageCost + extraSum - discountSum, 1000);
       if (urgent) base = Math.round(base * 1.3);
 
       var min = roundTo(base, 1000);
@@ -632,20 +634,21 @@
 
         if (typeSelect) {
           var mapping = {
-            landing: 'Продающий лендинг',
-            corporate: 'Корпоративный сайт / визитка',
+            landing: 'Лендинг',
+            corporate: 'Лендинг на CMS (WordPress / Bitrix)',
             shop: 'Интернет-магазин',
-            app: 'Fullstack-приложение'
+            app: 'B2B / Fullstack-проект'
           };
-          var desired = mapping[(calc.querySelector('input[name="calcType"]:checked') || {}).value] || 'Лендинг (MVP)';
+          var desired = mapping[(calc.querySelector('input[name="calcType"]:checked') || {}).value] || 'Лендинг';
           if ($$('option', typeSelect).some(function (o) { return o.value === desired; })) typeSelect.value = desired;
         }
 
         if (budgetSelect) {
-          var budget = min < 30000 ? 'До 30 000 ₽'
-            : min < 60000 ? '30 000–60 000 ₽'
-              : min < 120000 ? '60 000–120 000 ₽'
-                : 'Более 120 000 ₽';
+          var budget = min < 5000 ? 'До 5 000 ₽'
+            : min < 15000 ? '5 000–15 000 ₽'
+              : min < 50000 ? '15 000–50 000 ₽'
+                : min < 200000 ? '50 000–200 000 ₽'
+                  : 'Более 200 000 ₽';
           budgetSelect.value = budget;
         }
 
