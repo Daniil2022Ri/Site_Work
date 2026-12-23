@@ -163,6 +163,25 @@
     });
   });
 
+  /* ---------- Витрина «Примеры работ»: разворачивание ---------- */
+  var workToggle = $('#workToggle');
+  var workGallery = $('#workGallery');
+
+  if (workToggle && workGallery) {
+    workToggle.addEventListener('click', function () {
+      var open = !workGallery.classList.contains('is-open');
+      workGallery.classList.toggle('is-open', open);
+      workToggle.classList.toggle('is-open', open);
+      workToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+
+      if (open) {
+        window.setTimeout(function () {
+          workGallery.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
+        }, prefersReduced ? 0 : 140);
+      }
+    });
+  }
+
   /* ---------- Бегущая строка: дублируем элементы для плавного цикла ---------- */
   $$('.stack__track').forEach(function (track) {
     var copy = track.cloneNode(true);

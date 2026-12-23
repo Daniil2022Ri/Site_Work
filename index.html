@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
-  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+  <noscript><style>.reveal{opacity:1;transform:none}.work-gallery{grid-template-rows:1fr;opacity:1;visibility:visible}</style></noscript>
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти к содержанию</a>
@@ -164,30 +164,30 @@
           <div class="mock" id="heroMock">
             <div class="mock__bar">
               <span class="mock__dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="mock__url" id="mockUrl">citilink — интернет-магазин электроники</span>
-              <span class="mock__live"><i aria-hidden="true"></i>живой сайт</span>
+              <span class="mock__url" id="mockUrl">maclay — ЖК бизнес-класса</span>
+              <span class="mock__live"><i aria-hidden="true"></i>пример работы</span>
             </div>
 
             <div class="mock__stage">
-              <img class="mock__slide is-active" data-url="citilink — интернет-магазин электроники" data-tab="0"
-                   src="assets/img/cases/citilink.webp" width="1200" height="750" fetchpriority="high"
-                   alt="Ситилинк — интернет-магазин электроники: баннер и подборки товаров">
-              <img class="mock__slide" data-url="divan — интернет-магазин мебели" data-tab="1"
-                   src="assets/img/cases/divan.webp" width="1200" height="750" loading="lazy"
-                   alt="Divan.ru — интернет-магазин мебели и декора">
-              <img class="mock__slide" data-url="tilda — конструктор сайтов" data-tab="2"
-                   src="assets/img/cases/tilda.webp" width="1200" height="750" loading="lazy"
-                   alt="Tilda — платформа для создания сайтов и лендингов">
-              <img class="mock__slide" data-url="skyeng — онлайн-школа английского" data-tab="3"
-                   src="assets/img/cases/skyeng.webp" width="1200" height="750" loading="lazy"
-                   alt="Skyeng — онлайн-школа английского языка">
+              <img class="mock__slide is-active" data-url="maclay — ЖК бизнес-класса" data-tab="0"
+                   src="assets/img/cases/maclay.webp" width="1200" height="750" fetchpriority="high"
+                   alt="ЖК Maclay — продающий лендинг недвижимости">
+              <img class="mock__slide" data-url="brynner — жилой комплекс" data-tab="1"
+                   src="assets/img/cases/brynner.webp" width="1200" height="750" loading="lazy"
+                   alt="ЖК Бриннер — лендинг жилого комплекса">
+              <img class="mock__slide" data-url="taboored — мебель на заказ" data-tab="2"
+                   src="assets/img/cases/taboored.webp" width="1200" height="750" loading="lazy"
+                   alt="Табу Ред — сайт мебельного бюро">
+              <img class="mock__slide" data-url="revolems — защита информации" data-tab="3"
+                   src="assets/img/cases/revolems.webp" width="1200" height="750" loading="lazy"
+                   alt="РеволЭМС — сайт компании по защите информации">
             </div>
 
-            <div class="mock__tabs" role="group" aria-label="Превью живых сайтов">
-              <button class="mock__tab is-active" type="button" data-slide="0" aria-pressed="true">Ситилинк</button>
-              <button class="mock__tab" type="button" data-slide="1" aria-pressed="false">Divan.ru</button>
-              <button class="mock__tab" type="button" data-slide="2" aria-pressed="false">Tilda</button>
-              <button class="mock__tab" type="button" data-slide="3" aria-pressed="false">Skyeng</button>
+            <div class="mock__tabs" role="group" aria-label="Превью примеров работ">
+              <button class="mock__tab is-active" type="button" data-slide="0" aria-pressed="true">Maclay</button>
+              <button class="mock__tab" type="button" data-slide="1" aria-pressed="false">Бриннер</button>
+              <button class="mock__tab" type="button" data-slide="2" aria-pressed="false">Табу Ред</button>
+              <button class="mock__tab" type="button" data-slide="3" aria-pressed="false">РеволЭМС</button>
             </div>
           </div>
 
@@ -389,125 +389,448 @@
     <!-- ================= РАБОТЫ ================= -->
     <section class="section section--alt" id="work">
       <div class="container">
-        <header class="section__head reveal">
+        <header class="section__head section__head--center reveal">
           <p class="section__label"><span>02</span> Работы</p>
-          <h2 class="section__title">Живые сайты<br>российских компаний</h2>
+          <h2 class="section__title">Примеры работ<br>из разных ниш</h2>
           <p class="section__lead">
-            Примеры сильных сайтов из разных ниш — магазины, лендинги и веб-сервисы.
-            Каждый открывается и работает: смотрите структуру, подачу и удобство.
+            Живые сайты небольших студий, брендов и локальных компаний:
+            лендинги, магазины, корпоративные и информационные проекты.
+            Нажмите кнопку — витрина развернётся.
           </p>
         </header>
 
-        <div class="filters reveal" aria-label="Фильтр проектов">
-          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Все <span>6</span></button>
-          <button class="filter" type="button" data-filter="shop" aria-pressed="false">Магазины <span>2</span></button>
-          <button class="filter" type="button" data-filter="landing" aria-pressed="false">Лендинги <span>1</span></button>
-          <button class="filter" type="button" data-filter="web" aria-pressed="false">Веб-сервисы <span>3</span></button>
+        <div class="work-toggle-wrap reveal">
+          <button class="work-toggle" id="workToggle" type="button" aria-expanded="false" aria-controls="workGallery">
+            <span class="work-toggle__icon" aria-hidden="true"><svg class="icon"><use href="#i-layout"/></svg></span>
+            <span class="work-toggle__text">
+              <b>Примеры работ</b>
+              <em>24 живых сайтов · лендинги · магазины · компании · медиа</em>
+            </span>
+            <span class="work-toggle__arrow" aria-hidden="true"><svg class="icon"><use href="#i-arrow"/></svg></span>
+          </button>
         </div>
 
-        <div class="cases" id="cases">
-          <article class="case reveal" data-cat="shop">
-            <a class="case__media" href="https://www.citilink.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт Ситилинк">
-              <img src="assets/img/cases/citilink.webp" width="1200" height="750" alt="Ситилинк — интернет-магазин электроники: баннер и подборки товаров" loading="lazy">
-              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
-            </a>
-            <div class="case__body">
-              <div class="case__meta">
-                <span class="tag">Магазин</span>
-                <span class="tag tag--ghost">E-commerce</span>
-              </div>
-              <h3>Ситилинк — интернет-магазин электроники</h3>
-              <p>Крупный магазин техники: каталог с фильтрами, карточки товаров, сравнение, корзина и доставка по всей России.</p>
-              <div class="case__foot">
-                <a class="link" href="https://www.citilink.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-              </div>
+        <div class="work-gallery" id="workGallery">
+          <div class="work-gallery__inner">
+            <div class="filters reveal" aria-label="Фильтр проектов">
+              <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Все <span>24</span></button>
+              <button class="filter" type="button" data-filter="landing" aria-pressed="false">Лендинги <span>8</span></button>
+              <button class="filter" type="button" data-filter="shop" aria-pressed="false">Магазины <span>5</span></button>
+              <button class="filter" type="button" data-filter="corp" aria-pressed="false">Компании <span>9</span></button>
+              <button class="filter" type="button" data-filter="media" aria-pressed="false">Медиа <span>2</span></button>
             </div>
-          </article>
-          <article class="case reveal" data-cat="shop">
-            <a class="case__media" href="https://divan.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт Divan.ru">
-              <img src="assets/img/cases/divan.webp" width="1200" height="750" alt="Divan.ru — интернет-магазин мебели: витрина и подборки" loading="lazy">
-              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
-            </a>
-            <div class="case__body">
-              <div class="case__meta">
-                <span class="tag">Магазин</span>
-                <span class="tag tag--ghost">Каталог</span>
-              </div>
-              <h3>Divan.ru — магазин мебели и декора</h3>
-              <p>Мебельный e-commerce с большой витриной, подборками по комнатам, быстрым заказом и расчётом доставки.</p>
-              <div class="case__foot">
-                <a class="link" href="https://divan.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-              </div>
-            </div>
-          </article>
+
+            <div class="cases" id="cases">
           <article class="case reveal" data-cat="landing">
-            <a class="case__media" href="https://tilda.cc/ru/" target="_blank" rel="noopener" aria-label="Открыть сайт Tilda">
-              <img src="assets/img/cases/tilda.webp" width="1200" height="750" alt="Tilda — лендинг платформы для создания сайтов" loading="lazy">
+            <a class="case__media" href="https://mac-lay.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт maclay">
+              <img src="assets/img/cases/maclay.webp" width="1200" height="750" alt="ЖК Maclay — продающий лендинг недвижимости" loading="lazy">
               <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
             </a>
             <div class="case__body">
               <div class="case__meta">
                 <span class="tag">Лендинг</span>
-                <span class="tag tag--ghost">Платформа</span>
+                <span class="tag tag--ghost">Недвижимость</span>
               </div>
-              <h3>Tilda — платформа для сайтов и лендингов</h3>
-              <p>Продающий лендинг с понятным оффером, живыми примерами работ и быстрым стартом создания сайта.</p>
+              <h3>ЖК Maclay — жилой комплекс бизнес-класса</h3>
+              <p>Продающий лендинг жилого комплекса: атмосферные визуалы, планировки, преимущества и форма записи на просмотр.</p>
               <div class="case__foot">
-                <a class="link" href="https://tilda.cc/ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="link" href="https://mac-lay.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
               </div>
             </div>
           </article>
-          <article class="case reveal" data-cat="web">
-            <a class="case__media" href="https://timeweb.com/ru/" target="_blank" rel="noopener" aria-label="Открыть сайт Timeweb">
-              <img src="assets/img/cases/timeweb.webp" width="1200" height="750" alt="Timeweb — сайт хостинг-провайдера с тарифами" loading="lazy">
+          <article class="case reveal" data-cat="landing">
+            <a class="case__media" href="https://brynner.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт brynner">
+              <img src="assets/img/cases/brynner.webp" width="1200" height="750" alt="ЖК Бриннер — лендинг жилого комплекса" loading="lazy">
               <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
             </a>
             <div class="case__body">
               <div class="case__meta">
-                <span class="tag">Веб-сервис</span>
-                <span class="tag tag--ghost">Хостинг</span>
+                <span class="tag">Лендинг</span>
+                <span class="tag tag--ghost">Недвижимость</span>
               </div>
-              <h3>Timeweb — хостинг и облачные сервисы</h3>
-              <p>Сайт хостинг-провайдера: тарифы, калькулятор подбора, база знаний и личный кабинет клиента.</p>
+              <h3>ЖК «Бриннер» — комфорт-класс в центре</h3>
+              <p>Эмоциональный заголовок «Вы — в главной роли», крупные планировки, инфраструктура и заявка на подбор квартиры.</p>
               <div class="case__foot">
-                <a class="link" href="https://timeweb.com/ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="link" href="https://brynner.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
               </div>
             </div>
           </article>
-          <article class="case reveal" data-cat="web">
-            <a class="case__media" href="https://www.moysklad.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт МойСклад">
-              <img src="assets/img/cases/moysklad.webp" width="1200" height="750" alt="МойСклад — облачная ERP для бизнеса" loading="lazy">
+          <article class="case reveal" data-cat="landing">
+            <a class="case__media" href="https://five-dom.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт fivedom">
+              <img src="assets/img/cases/fivedom.webp" width="1200" height="750" alt="Five Дом — лендинг жилого комплекса" loading="lazy">
               <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
             </a>
             <div class="case__body">
               <div class="case__meta">
-                <span class="tag">Веб-сервис</span>
-                <span class="tag tag--ghost">SaaS</span>
+                <span class="tag">Лендинг</span>
+                <span class="tag tag--ghost">Недвижимость</span>
               </div>
-              <h3>МойСклад — облачная ERP для бизнеса</h3>
-              <p>B2B-сервис для торговли и склада: учёт заказов, товаров, денег и клиентов в одном окне.</p>
+              <h3>Five Дом — жизнь на отлично</h3>
+              <p>Лендинг комфорт+ для семей: планировки, двор, инфраструктура, ипотека и понятный путь к заявке.</p>
               <div class="case__foot">
-                <a class="link" href="https://www.moysklad.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="link" href="https://five-dom.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
               </div>
             </div>
           </article>
-          <article class="case case--wide reveal" data-cat="web">
-            <a class="case__media" href="https://skyeng.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт Skyeng">
-              <img src="assets/img/cases/skyeng.webp" width="1200" height="750" alt="Skyeng — онлайн-школа английского языка" loading="lazy">
+          <article class="case reveal" data-cat="landing">
+            <a class="case__media" href="https://kenon-park.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт kenonpark">
+              <img src="assets/img/cases/kenonpark.webp" width="1200" height="750" alt="Кенон Ривьера Парк — лендинг жилого комплекса" loading="lazy">
               <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
             </a>
             <div class="case__body">
               <div class="case__meta">
-                <span class="tag">Веб-сервис</span>
-                <span class="tag tag--ghost">EdTech</span>
+                <span class="tag">Лендинг</span>
+                <span class="tag tag--ghost">Недвижимость</span>
               </div>
-              <h3>Skyeng — онлайн-школа английского языка</h3>
-              <p>Образовательный сервис с подбором программы, личным кабинетом, расписанием занятий и оплатой онлайн.</p>
+              <h3>Кенон Ривьера Парк — новый центр притяжения</h3>
+              <p>Жилой комплекс в Чите: парк, квартиры, галерея и запись на экскурсию по шоуруму.</p>
               <div class="case__foot">
-                <a class="link" href="https://skyeng.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="link" href="https://kenon-park.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
               </div>
             </div>
           </article>
+          <article class="case reveal" data-cat="landing">
+            <a class="case__media" href="https://port-may.com/" target="_blank" rel="noopener" aria-label="Открыть сайт portmay">
+              <img src="assets/img/cases/portmay.webp" width="1200" height="750" alt="Port May — лендинг жилого комплекса бизнес-класса" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Лендинг</span>
+                <span class="tag tag--ghost">Недвижимость</span>
+              </div>
+              <h3>Port May — верный курс на твоё море</h3>
+              <p>Бизнес-класс у Золотого Рога: видовые квартиры, whitebox, двор без машин и премиальная подача.</p>
+              <div class="case__foot">
+                <a class="link" href="https://port-may.com/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="landing">
+            <a class="case__media" href="https://semen-dots.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт semen-dots">
+              <img src="assets/img/cases/semen-dots.webp" width="1200" height="750" alt="Семён Доц — лендинг иллюзиониста" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Лендинг</span>
+                <span class="tag tag--ghost">Шоу</span>
+              </div>
+              <h3>Семён Доц — уникальный иллюзионист</h3>
+              <p>Персональный лендинг артиста: программа шоу, видео, отзывы и заявка на мероприятие.</p>
+              <div class="case__foot">
+                <a class="link" href="https://semen-dots.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="landing">
+            <a class="case__media" href="https://sputnik-tour.tilda.ws/" target="_blank" rel="noopener" aria-label="Открыть сайт sputniktour">
+              <img src="assets/img/cases/sputniktour.webp" width="1200" height="750" alt="Спутник — промо-лендинг космического турпроекта" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Лендинг</span>
+                <span class="tag tag--ghost">Промо</span>
+              </div>
+              <h3>«Спутник» — турпроект полёта на Луну</h3>
+              <p>Необычный промо-лендинг: набор волонтёров в космический турполёт и форма заявки.</p>
+              <div class="case__foot">
+                <a class="link" href="https://sputnik-tour.tilda.ws/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="landing">
+            <a class="case__media" href="https://selekta.online/" target="_blank" rel="noopener" aria-label="Открыть сайт selekta">
+              <img src="assets/img/cases/selekta.webp" width="1200" height="750" alt="СЕЛЕКТА: Легенды — лендинг афиши шоу" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Лендинг</span>
+                <span class="tag tag--ghost">События</span>
+              </div>
+              <h3>СЕЛЕКТА: Легенды — афиша шоу</h3>
+              <p>Афиша мероприятия: программа, участники, дата и покупка билетов на одном экране.</p>
+              <div class="case__foot">
+                <a class="link" href="https://selekta.online/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="shop">
+            <a class="case__media" href="https://mimipuf.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт mimipuf">
+              <img src="assets/img/cases/mimipuf.webp" width="1200" height="750" alt="Mimipuf — интернет-магазин детских пуфов" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Магазин</span>
+                <span class="tag tag--ghost">Товары</span>
+              </div>
+              <h3>Mimipuf — сенсорные пуфы для малышей</h3>
+              <p>Детские пуфы с первых дней: карточки товаров, выбор модели, преимущества и оформление заказа.</p>
+              <div class="case__foot">
+                <a class="link" href="https://mimipuf.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="shop">
+            <a class="case__media" href="https://parapete.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт parapete">
+              <img src="assets/img/cases/parapete.webp" width="1200" height="750" alt="Парапет — сайт бренда домашнего текстиля" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Магазин</span>
+                <span class="tag tag--ghost">Товары</span>
+              </div>
+              <h3>Парапет — домашний текстиль</h3>
+              <p>Бренд постельного белья и пледов: коллекции, каталог, доставка и тёплая атмосферная подача.</p>
+              <div class="case__foot">
+                <a class="link" href="https://parapete.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="shop">
+            <a class="case__media" href="https://taboored.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт taboored">
+              <img src="assets/img/cases/taboored.webp" width="1200" height="750" alt="Табу Ред — сайт мебельного бюро" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Магазин</span>
+                <span class="tag tag--ghost">Товары</span>
+              </div>
+              <h3>Табу Ред — мебель на заказ</h3>
+              <p>Мебельное бюро: проекты, материалы, производство и заявка на расчёт нестандартной мебели.</p>
+              <div class="case__foot">
+                <a class="link" href="https://taboored.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="shop">
+            <a class="case__media" href="https://bloomerror.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт bloomerror">
+              <img src="assets/img/cases/bloomerror.webp" width="1200" height="750" alt="Bloomerror — цветочный интернет-магазин" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Магазин</span>
+                <span class="tag tag--ghost">Товары</span>
+              </div>
+              <h3>Bloomerror — цветочный магазин</h3>
+              <p>Цветы из Петербурга: витрина букетов, честные цены и онлайн-заказ.</p>
+              <div class="case__foot">
+                <a class="link" href="https://bloomerror.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="shop">
+            <a class="case__media" href="https://lineaforst-nn.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт lineaforst">
+              <img src="assets/img/cases/lineaforst.webp" width="1200" height="750" alt="Linea Forst — сайт мебельного ателье" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Магазин</span>
+                <span class="tag tag--ghost">Товары</span>
+              </div>
+              <h3>Linea Forst — мебельное ателье</h3>
+              <p>Мебель на заказ из Нижнего Новгорода: коллекции, интерьеры и философия бренда.</p>
+              <div class="case__foot">
+                <a class="link" href="https://lineaforst-nn.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="corp">
+            <a class="case__media" href="https://admiraldv.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт admiraldv">
+              <img src="assets/img/cases/admiraldv.webp" width="1200" height="750" alt="АдмиралСтрой — сайт строительной компании" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Компания</span>
+                <span class="tag tag--ghost">Строительство</span>
+              </div>
+              <h3>АдмиралСтрой — строительство объектов</h3>
+              <p>Строительство коммерческих и промышленных зданий на Дальнем Востоке: услуги, проекты, расчёт.</p>
+              <div class="case__foot">
+                <a class="link" href="https://admiraldv.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="corp">
+            <a class="case__media" href="https://leksadesign.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт leksadesign">
+              <img src="assets/img/cases/leksadesign.webp" width="1200" height="750" alt="LEKSA DESIGN — сайт студии дизайна интерьеров" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Компания</span>
+                <span class="tag tag--ghost">Дизайн</span>
+              </div>
+              <h3>LEKSA DESIGN — дизайн интерьеров</h3>
+              <p>Системный подход к проектированию интерьеров: портфолио проектов, этапы работы, консультация.</p>
+              <div class="case__foot">
+                <a class="link" href="https://leksadesign.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="corp">
+            <a class="case__media" href="https://revolems.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт revolems">
+              <img src="assets/img/cases/revolems.webp" width="1200" height="750" alt="РеволЭМС — сайт компании по защите информации" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Компания</span>
+                <span class="tag tag--ghost">Технологии</span>
+              </div>
+              <h3>РеволЭМС — защита информации</h3>
+              <p>Электромагнитная экранировка и защита информации: решения, отрасли и контакты.</p>
+              <div class="case__foot">
+                <a class="link" href="https://revolems.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="corp">
+            <a class="case__media" href="https://tdhamada.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт tdhamada">
+              <img src="assets/img/cases/tdhamada.webp" width="1200" height="750" alt="HAMADA — сайт поставщика фасадных систем" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Компания</span>
+                <span class="tag tag--ghost">Производство</span>
+              </div>
+              <h3>HAMADA — фасадные системы</h3>
+              <p>Фасадные материалы и системы: каталог, подбор, доставка по Дальнему Востоку и монтаж.</p>
+              <div class="case__foot">
+                <a class="link" href="https://tdhamada.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="corp">
+            <a class="case__media" href="https://vlogistic.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт vlogistic">
+              <img src="assets/img/cases/vlogistic.webp" width="1200" height="750" alt="Восток Логистик — сайт логистической компании" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Компания</span>
+                <span class="tag tag--ghost">Логистика</span>
+              </div>
+              <h3>Восток Логистик — доставка грузов</h3>
+              <p>Транспортно-логистическая компания: доставка от 10 кг по РФ и миру, парк, склады, контейнеры.</p>
+              <div class="case__foot">
+                <a class="link" href="https://vlogistic.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="corp">
+            <a class="case__media" href="https://vmpp.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт vmpp">
+              <img src="assets/img/cases/vmpp.webp" width="1200" height="750" alt="ВМТП Первомайский — сайт контейнерного терминала" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Компания</span>
+                <span class="tag tag--ghost">Логистика</span>
+              </div>
+              <h3>ВМТП «Первомайский» — контейнерный терминал</h3>
+              <p>Контейнерный терминал во Владивостоке: услуги, инфраструктура и преимущества бухты Золотой Рог.</p>
+              <div class="case__foot">
+                <a class="link" href="https://vmpp.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="corp">
+            <a class="case__media" href="https://sigirgroup.com/" target="_blank" rel="noopener" aria-label="Открыть сайт sigir">
+              <img src="assets/img/cases/sigir.webp" width="1200" height="750" alt="SIGIR — сайт логистической компании" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Компания</span>
+                <span class="tag tag--ghost">Логистика</span>
+              </div>
+              <h3>SIGIR — комплексные логистические решения</h3>
+              <p>Решения для промышленности и ритейла: перевозки, склады, таможня и понятная структура услуг.</p>
+              <div class="case__foot">
+                <a class="link" href="https://sigirgroup.com/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="corp">
+            <a class="case__media" href="https://nasstysiia.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт nasstysiia">
+              <img src="assets/img/cases/nasstysiia.webp" width="1200" height="750" alt="Анастасия Плылова — сайт видеографа" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Компания</span>
+                <span class="tag tag--ghost">Услуги</span>
+              </div>
+              <h3>Анастасия Плылова — видеограф</h3>
+              <p>Портфолио коммерческого видеографа: работы для брендов, услуги, этапы съёмки, бронирование.</p>
+              <div class="case__foot">
+                <a class="link" href="https://nasstysiia.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="corp">
+            <a class="case__media" href="https://stanisla.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт stanisla">
+              <img src="assets/img/cases/stanisla.webp" width="1200" height="750" alt="STANISLA — сайт сервиса ремонта Apple" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Компания</span>
+                <span class="tag tag--ghost">Услуги</span>
+              </div>
+              <h3>STANISLA — ремонт техники Apple</h3>
+              <p>Сервис ремонта iPhone, MacBook и iPad: цены, фотоотчёты, адреса мастерских и запись.</p>
+              <div class="case__foot">
+                <a class="link" href="https://stanisla.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="media">
+            <a class="case__media" href="https://cinemaroutine.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт cinemaroutine">
+              <img src="assets/img/cases/cinemaroutine.webp" width="1200" height="750" alt="Синема Рутин — сайт издания о кино" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Медиа</span>
+                <span class="tag tag--ghost">Медиа</span>
+              </div>
+              <h3>Синема Рутин — издание о кино</h3>
+              <p>Независимое издание о кинематографе и современной культуре: статьи, подборки, спецпроекты.</p>
+              <div class="case__foot">
+                <a class="link" href="https://cinemaroutine.ru/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="case reveal" data-cat="media">
+            <a class="case__media" href="https://asmr-marketing.tilda.ws/" target="_blank" rel="noopener" aria-label="Открыть сайт asmr">
+              <img src="assets/img/cases/asmr.webp" width="1200" height="750" alt="ASMR — лонгрид о звуковом маркетинге" loading="lazy">
+              <span class="case__open"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </a>
+            <div class="case__body">
+              <div class="case__meta">
+                <span class="tag">Медиа</span>
+                <span class="tag tag--ghost">Медиа</span>
+              </div>
+              <h3>ASMR — как бренды нашептывают клиентов</h3>
+              <p>Лонгрид о звуковом маркетинге: исследование, примеры, инфографика и выводы.</p>
+              <div class="case__foot">
+                <a class="link" href="https://asmr-marketing.tilda.ws/" target="_blank" rel="noopener">Открыть сайт <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </article>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -556,10 +879,10 @@
             <fieldset class="calc__group">
               <legend>Страниц или секций</legend>
               <div class="calc__range">
-                <input type="range" id="calcPages" min="1" max="15" step="1" value="1" aria-describedby="calcPagesOut">
+                <input type="range" id="calcPages" min="1" max="30" step="1" value="1" aria-describedby="calcPagesOut">
                 <output id="calcPagesOut" for="calcPages">1</output>
               </div>
-              <p class="calc__hint">Для лендинга это страницы (первая — 3 000 ₽, каждая следующая — +1 000 ₽), для сайта и магазина — страницы. Домен и хостинг оплачиваются отдельно по себестоимости: от ~450 ₽.</p>
+              <p class="calc__hint">От 1 до 30 страниц или секций. Для лендинга первая — 3 000 ₽, каждая следующая — +1 000 ₽. Домен и хостинг оплачиваются отдельно по себестоимости: от ~450 ₽.</p>
             </fieldset>
 
             <fieldset class="calc__group">
