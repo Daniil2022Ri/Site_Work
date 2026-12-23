@@ -1,4 +1,4 @@
-# Сайт-визитка · Даниил Рыбьяков
+# Сайт-визитка · студия «СайтСмит»
 
 Лендинг для продажи услуг разработки: лендинги, корпоративные сайты, интернет-магазины,
 верстка по макету и fullstack. Тёмная «инженерная» эстетика в стиле технического портфолио,
@@ -208,12 +208,12 @@ grep -n "danilRyDeveloperFullStack\|hhffcgubv@gmail.com" index.html assets/js/ma
 **Цвета, шрифты, отступы** — `assets/css/style.css`, секция `:root`
 (акцент `--accent: #ff9d00`, фон `--bg: #07080b`).
 
-**Домен.** Замените `https://daniil-rybiakov.ru/` на свой: `<link rel="canonical">`,
+**Домен.** Замените `https://saytsmit.ru/` на свой: `<link rel="canonical">`,
 `og:url`, `og:image`, JSON-LD (`@id`, `url`).
 
 **Фото.** В блоке «Обо мне» — типографическая карточка с монограммой DR, а не чужое фото.
 Если нужно настоящее: положите `assets/img/photo.webp` (квадрат ~600 px) и замените
-`.about__monogram` на `<img src="assets/img/photo.webp" alt="Даниил Рыбьяков">`.
+`.about__monogram` на логотип или фото команды (квадрат ~600 px).
 
 **Политика конфиденциальности** — `<dialog id="privacyDialog">` в конце `index.html`.
 Текст написан под сайт без сервера и трекеров; если добавите Метрику — обновите его.
@@ -298,6 +298,4 @@ python scripts/build-og.py       # пересобрать обложку 1200×6
 
 ---
 
-Сделано под Даниила Рыбьякова: [GitHub](https://github.com/Daniil2022Ri) ·
-[Техническое портфолио](https://daniil2022ri.github.io/Portfolio_Backend/) ·
-[Telegram](https://t.me/danilRyDeveloperFullStack)
+Студия «СайтСмит» · [Telegram](https://t.me/danilRyDeveloperFullStack) · [MAX](https://max.ru/u/f9LHodD0cOK4_t0NqBZ_YVcwKs9guDmq-vQzevhD-WN1w2qOTQJVZOSrmBg)

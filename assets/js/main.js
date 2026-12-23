@@ -1,5 +1,5 @@
 /* ============================================================
-   Даниил Рыбьяков — сайты под ключ
+   СайтСмит — студия сайтов
    Vanilla JS, no dependencies.
    ============================================================ */
 (function () {
@@ -287,7 +287,61 @@
   var resetForm = $('#resetForm');
 
   var TELEGRAM_URL = 'https://t.me/danilRyDeveloperFullStack';
+  var MAX_URL = 'https://max.ru/u/f9LHodD0cOK4_t0NqBZ_YVcwKs9guDmq-vQzevhD-WN1w2qOTQJVZOSrmBg';
   var EMAIL = 'hhffcgubv@gmail.com';
+
+  /* ---------- Слайдер услуг и чипсы бюджета в форме ---------- */
+  var fTypeInput = $('#fType');
+  var fBudgetInput = $('#fBudget');
+  var typeRadios = $$('input[name="typeChoice"]');
+  var budgetRadios = $$('input[name="budgetChoice"]');
+
+  function setTypeValue(value) {
+    var matched = null;
+    typeRadios.forEach(function (radio) {
+      radio.checked = radio.value === value;
+      if (radio.checked) matched = radio;
+    });
+    if (!matched) return;
+    if (fTypeInput) fTypeInput.value = value;
+    var chip = matched.closest('.type-chip');
+    var track = matched.closest('.type-slider__track');
+    if (chip && track) {
+      var left = chip.offsetLeft - track.clientWidth / 2 + chip.offsetWidth / 2;
+      track.scrollTo({ left: left, behavior: prefersReduced ? 'auto' : 'smooth' });
+    }
+  }
+
+  function setBudgetValue(value) {
+    var matched = false;
+    budgetRadios.forEach(function (radio) {
+      radio.checked = radio.value === value;
+      if (radio.checked) matched = true;
+    });
+    if (matched && fBudgetInput) fBudgetInput.value = value;
+  }
+
+  typeRadios.forEach(function (radio) {
+    radio.addEventListener('change', function () {
+      if (radio.checked && fTypeInput) fTypeInput.value = radio.value;
+    });
+  });
+  budgetRadios.forEach(function (radio) {
+    radio.addEventListener('change', function () {
+      if (radio.checked && fBudgetInput) fBudgetInput.value = radio.value;
+    });
+  });
+
+  $$('.type-slider__nav').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var slider = button.closest('.type-slider');
+      var track = slider ? slider.querySelector('.type-slider__track') : null;
+      if (!track) return;
+      var dir = Number(button.getAttribute('data-slide-dir')) || 1;
+      var step = Math.max(250, track.clientWidth * 0.72);
+      track.scrollBy({ left: dir * step, behavior: prefersReduced ? 'auto' : 'smooth' });
+    });
+  });
 
   function setError(input, message) {
     var field = input.closest('.field');
@@ -435,6 +489,8 @@
     if (resetForm) {
       resetForm.addEventListener('click', function () {
         form.reset();
+        if (fTypeInput) fTypeInput.value = (typeRadios.filter(function (r) { return r.checked; })[0] || {}).value || 'Лендинг';
+        if (fBudgetInput) fBudgetInput.value = (budgetRadios.filter(function (r) { return r.checked; })[0] || {}).value || 'Пока не определён';
         result.hidden = true;
         form.hidden = false;
         var nameField = $('#fName');
@@ -448,13 +504,9 @@
   $$('[data-package]').forEach(function (button) {
     button.addEventListener('click', function () {
       var value = button.getAttribute('data-package');
-      var typeSelect = $('#fType');
       var contact = $('#contact');
 
-      if (typeSelect && value) {
-        var options = Array.prototype.slice.call(typeSelect.options).map(function (o) { return o.value; });
-        if (options.indexOf(value) !== -1) typeSelect.value = value;
-      }
+      if (value) setTypeValue(value);
 
       if (contact) {
         contact.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
@@ -626,22 +678,18 @@
       calcCta.addEventListener('click', function () {
         var summary = calcCta.getAttribute('data-summary') || '';
         var min = Number(calcCta.getAttribute('data-min')) || 0;
-        var type = getType();
-        var typeSelect = $('#fType');
         var budgetSelect = $('#fBudget');
         var about = $('#fAbout');
         var contact = $('#contact');
 
-        if (typeSelect) {
-          var mapping = {
-            landing: 'Лендинг',
-            corporate: 'Лендинг на CMS (WordPress / Bitrix)',
-            shop: 'Интернет-магазин',
-            app: 'B2B / Fullstack-проект'
-          };
-          var desired = mapping[(calc.querySelector('input[name="calcType"]:checked') || {}).value] || 'Лендинг';
-          if ($$('option', typeSelect).some(function (o) { return o.value === desired; })) typeSelect.value = desired;
-        }
+        var mapping = {
+          landing: 'Лендинг',
+          corporate: 'Лендинг на CMS (WordPress / Bitrix)',
+          shop: 'Интернет-магазин',
+          app: 'B2B / Fullstack-проект'
+        };
+        var desired = mapping[(calc.querySelector('input[name="calcType"]:checked') || {}).value] || 'Лендинг';
+        setTypeValue(desired);
 
         if (budgetSelect) {
           var budget = min < 5000 ? 'До 5 000 ₽'
@@ -649,7 +697,7 @@
               : min < 50000 ? '15 000–50 000 ₽'
                 : min < 200000 ? '50 000–200 000 ₽'
                   : 'Более 200 000 ₽';
-          budgetSelect.value = budget;
+          setBudgetValue(budget);
         }
 
         if (about && !about.value.trim()) {
