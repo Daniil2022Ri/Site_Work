@@ -705,7 +705,7 @@
           landing: 'Лендинг',
           corporate: 'Лендинг на CMS (WordPress / Bitrix)',
           shop: 'Интернет-магазин',
-          app: 'B2B / Fullstack-проект'
+          app: 'B2B / сложный веб-проект'
         };
         var desired = mapping[(calc.querySelector('input[name="calcType"]:checked') || {}).value] || 'Лендинг';
         setTypeValue(desired);
