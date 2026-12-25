@@ -4336,3 +4336,55 @@ a.contact__item:hover .contact__arrow {
     padding: 10px;
   }
 }
+
+/* Переключатель языка в шапке (между «Контакты» и «Обсудить проект») */
+.lang-switch--header {
+  z-index: 40;
+}
+
+.lang-switch--header .lang-switch__btn {
+  padding: 6px 10px 6px 6px;
+  gap: 8px;
+}
+
+.lang-switch--header .lang-switch__globe {
+  width: 28px;
+  height: 28px;
+}
+
+.lang-switch--header .lang-switch__name {
+  display: none;
+}
+
+.lang-switch--header .lang-switch__menu {
+  min-width: 200px;
+}
+
+@media (max-width: 1080px) {
+  .lang-switch--header .lang-switch__btn {
+    padding: 6px 8px 6px 6px;
+  }
+
+  .lang-switch--header .lang-switch__chev {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .header__actions {
+    gap: 6px;
+  }
+
+  .lang-switch--header .lang-switch__btn {
+    padding: 5px 8px 5px 5px;
+  }
+
+  .lang-switch--header .lang-switch__globe {
+    width: 26px;
+    height: 26px;
+  }
+
+  .lang-switch--header .lang-switch__current {
+    font-size: 10px;
+  }
+}
